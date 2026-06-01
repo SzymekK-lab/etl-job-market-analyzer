@@ -1,0 +1,837 @@
+title,company,location,salary_from,salary_to,technologies,avg_salary
+Data Engineer,Johnson-Blanchard,Wrocław,16976.0,27922.0,"Docker,SQL,Python,docker",22449.0
+Data Analyst,"Warren, Velasquez and Soto",Kraków,13064.0,17568.0,"SQL,SQL,docker,SQL",15316.0
+Python Developer,Hood-Jacobs,Gdańsk,12188.0,20598.0,"docker,Python,SQL",16393.0
+Backend Developer,Hart LLC,Kraków,12775.0,18065.0,"SQL,Python,SQL,Python",15420.0
+BI Developer,Brown-Byrd,Warszawa,17034.0,27825.0,"Python,Python,Docker,PostgreSQL",22429.5
+Data Analyst,"Ochoa, Burns and Garner",Gdańsk,11669.0,16245.0,"Docker,SQL,Python,PostgreSQL,Python",13957.0
+Backend Developer,"Johnson, Woodward and Gordon",Unknown,17230.0,19818.0,"Python,PostgreSQL,SQL",18524.0
+BI Developer,"Calhoun, Ayala and Bailey",Warszawa,13457.0,20581.0,"SQL,SQL,Python",17019.0
+BI Developer,Mayer-Williams,Kraków,12146.0,14501.0,"docker,Python,PostgreSQL,SQL",13323.5
+Python Developer,Fernandez-Cooper,Unknown,9603.0,14942.0,"SQL,PostgreSQL,Python,docker",12272.5
+Python Developer,Hopkins-Cannon,Kraków,14880.0,19196.0,"docker,SQL,Python",17038.0
+Backend Developer,Austin and Sons,Warszawa,12772.0,24609.0,"Docker,SQL,SQL",18690.5
+Backend Developer,"Knight, Torres and Johnson",Poznań,16558.0,20226.0,"PostgreSQL,Python,SQL",18392.0
+Data Engineer,"Reid, Snyder and Pena",Poznań,10575.0,19108.0,"Docker,SQL,Python",14841.5
+Python Developer,"Boyd, Holloway and Carpenter",Gdańsk,15423.0,19863.0,"SQL,Docker",17643.0
+Data Analyst,Ball Ltd,Gdańsk,15910.0,24081.0,"Python,SQL,SQL,Docker,SQL",19995.5
+Python Developer,Wallace PLC,Warszawa,10691.0,20666.0,"Python,docker,PostgreSQL,Python,Docker",15678.5
+BI Developer,Obrien-Murray,Unknown,8692.0,20225.0,"Python,PostgreSQL,docker,SQL,Docker",14458.5
+BI Developer,"Fisher, Taylor and Adams",Gdańsk,9798.0,17325.0,"SQL,SQL,PostgreSQL",13561.5
+BI Developer,Buchanan-Price,Gdańsk,8347.0,13993.0,"SQL,SQL",11170.0
+Backend Developer,Bailey-Jacobs,Unknown,9159.0,14866.0,"Python,Python,SQL,docker",12012.5
+Backend Developer,Mcconnell PLC,Poznań,17031.0,20736.0,"Python,docker",18883.5
+Backend Developer,"Powers, Stewart and Stevens",Gdańsk,15964.0,27196.0,"docker,PostgreSQL,SQL,Docker,Python",21580.0
+Python Developer,"Henderson, Stokes and Rodriguez",Unknown,16707.0,23567.0,"SQL,Python,PostgreSQL",20137.0
+Data Analyst,Griffith Group,Warszawa,15935.0,21961.0,"Python,docker,SQL",18948.0
+Backend Developer,"Estrada, Manning and James",Unknown,17516.0,27901.0,"Python,docker",22708.5
+Backend Developer,Andersen and Sons,Warszawa,16381.0,27316.0,"Python,Python,PostgreSQL,docker,SQL",21848.5
+Data Engineer,"Garcia, Powers and Preston",Gdańsk,14122.0,18328.0,"Docker,Python,SQL,PostgreSQL",16225.0
+Data Analyst,"Adkins, Fitzgerald and Foster",Gdańsk,12802.0,17090.0,"SQL,Docker,docker",14946.0
+Data Analyst,"Williams, Hobbs and Nichols",Warszawa,12227.0,23373.0,"Python,docker,SQL",17800.0
+BI Developer,Smith and Sons,Warszawa,13931.0,17690.0,"Python,SQL,SQL,Python",15810.5
+Data Engineer,Owens Group,Warszawa,12877.0,15381.0,"Python,Python,docker",14129.0
+Data Analyst,"Blake, Mcguire and Elliott",Unknown,12980.0,18692.0,"docker,SQL,Python",15836.0
+Data Engineer,"Chen, Pearson and Moore",Gdańsk,12387.0,22328.0,"Python,PostgreSQL",17357.5
+Python Developer,Charles Ltd,Kraków,14851.0,24868.0,"docker,Docker,Python",19859.5
+BI Developer,"Holt, Lindsey and Bonilla",Kraków,17759.0,20606.0,"SQL,Python,docker",19182.5
+Data Engineer,Myers-Watts,Unknown,13436.0,20648.0,"PostgreSQL,Python",17042.0
+Python Developer,Sherman-Williams,Warszawa,13406.0,19425.0,"SQL,SQL,Docker,Python",16415.5
+BI Developer,Quinn-Nichols,Poznań,13278.0,16162.0,"Docker,PostgreSQL,Python,SQL",14720.0
+Data Engineer,Yang PLC,Warszawa,14210.0,20806.0,"Python,Docker,SQL,Python,SQL",17508.0
+Backend Developer,Pope and Sons,Wrocław,15527.0,27451.0,"Docker,Python",21489.0
+Data Engineer,"Peck, Smith and Brooks",Kraków,8671.0,18333.0,"SQL,Python,Python,Docker,SQL",13502.0
+Data Analyst,"Gonzalez, Wood and Williams",Warszawa,14262.0,21838.0,"Docker,SQL,Python,SQL,Python",18050.0
+Data Engineer,Hammond and Sons,Gdańsk,8719.0,19004.0,"Python,Python,PostgreSQL,Docker",13861.5
+Data Engineer,"Brown, Anderson and Key",Wrocław,11209.0,13338.0,"docker,Python,Python",12273.5
+Python Developer,"Gross, Barrett and Holland",Kraków,15190.0,19196.0,"Python,docker,SQL,SQL",17193.0
+BI Developer,Hood Ltd,Unknown,9255.0,17111.0,"Docker,Python,Python",13183.0
+Backend Developer,Harrell LLC,Poznań,14587.0,18505.0,"SQL,Docker,SQL",16546.0
+Python Developer,"Harris, Wilson and Davis",Poznań,9793.0,15228.0,"PostgreSQL,Python,docker,Docker",12510.5
+Data Analyst,Daniel-Whitehead,Wrocław,13428.0,19370.0,"Python,SQL,Python",16399.0
+Python Developer,Rivera-Collins,Kraków,15097.0,22603.0,"SQL,Docker,SQL,Python,PostgreSQL",18850.0
+Data Analyst,"Mendez, Vaughn and Adams",Kraków,12319.0,20285.0,"docker,SQL,PostgreSQL",16302.0
+Backend Developer,"Wheeler, Rodriguez and Villa",Kraków,11800.0,20844.0,"SQL,PostgreSQL",16322.0
+BI Developer,Wang-Mccormick,Kraków,8140.0,15572.0,"docker,Docker,SQL,Python",11856.0
+Python Developer,Hoover-Cunningham,Unknown,8610.0,16419.0,"Python,SQL,Docker,Python,PostgreSQL",12514.5
+Backend Developer,"Wise, Hall and Rodriguez",Unknown,12484.0,15443.0,"Python,SQL,SQL,Docker,SQL",13963.5
+Python Developer,Little Ltd,Warszawa,17378.0,21743.0,"Python,SQL,Docker,SQL",19560.5
+Data Engineer,Walsh-Marks,Kraków,17645.0,26893.0,"Python,PostgreSQL",22269.0
+Data Engineer,"Eaton, Ward and Tanner",Gdańsk,17852.0,22205.0,"Python,Python,Docker,Python",20028.5
+Backend Developer,Duncan Ltd,Unknown,15704.0,18773.0,"SQL,SQL,SQL,Python",17238.5
+Python Developer,Ross Inc,Poznań,13472.0,17537.0,"SQL,Python",15504.5
+BI Developer,Townsend-Hamilton,Wrocław,8577.0,20029.0,"Python,SQL,Python,Docker,SQL",14303.0
+Python Developer,"Martin, Taylor and Wilson",Gdańsk,15975.0,20362.0,"Docker,Python,SQL,Python",18168.5
+Data Engineer,Hanson-Porter,Gdańsk,12931.0,24848.0,"Python,SQL",18889.5
+BI Developer,Gregory-Chapman,Warszawa,12885.0,21383.0,"Python,docker",17134.0
+Data Analyst,Copeland PLC,Gdańsk,9268.0,17227.0,"Python,SQL",13247.5
+Data Engineer,"Alexander, Arnold and Kidd",Gdańsk,13335.0,17615.0,"Python,Docker,SQL,SQL",15475.0
+Data Engineer,Franco Group,Poznań,9570.0,16378.0,"SQL,Python,docker,PostgreSQL,SQL",12974.0
+Data Engineer,Thompson-Kerr,Kraków,12000.0,23613.0,"SQL,docker,PostgreSQL,SQL,Python",17806.5
+Data Analyst,Roach and Sons,Kraków,16723.0,27245.0,"Python,docker,Python,SQL",21984.0
+Python Developer,Torres-Davis,Gdańsk,14856.0,19240.0,"SQL,Python,SQL,Python,PostgreSQL",17048.0
+Python Developer,Dudley-Cooper,Unknown,16017.0,27156.0,"Docker,SQL",21586.5
+BI Developer,Fleming PLC,Warszawa,12897.0,23633.0,"docker,Docker",18265.0
+Python Developer,Ford-Williams,Kraków,17470.0,29218.0,"Docker,Python,SQL,Python",23344.0
+Data Analyst,"Orr, Oliver and Oliver",Gdańsk,9732.0,14227.0,"docker,Docker,SQL,Python,Python",11979.5
+Python Developer,"Barrett, Austin and Lynch",Wrocław,12410.0,23191.0,"Python,SQL",17800.5
+Backend Developer,Scott-Pearson,Unknown,16556.0,27502.0,"Python,PostgreSQL",22029.0
+Data Analyst,Diaz Inc,Unknown,14609.0,16658.0,"Python,Python,SQL,Docker",15633.5
+Data Engineer,Holt-Ramirez,Poznań,9451.0,16093.0,"PostgreSQL,docker,Docker,SQL,SQL",12772.0
+Backend Developer,Parrish and Sons,Unknown,12525.0,18392.0,"docker,SQL,Python,SQL",15458.5
+BI Developer,Berry PLC,Warszawa,11011.0,13879.0,"Python,SQL,docker,PostgreSQL",12445.0
+Backend Developer,Simon-Thomas,Gdańsk,14496.0,17900.0,"SQL,Docker",16198.0
+Backend Developer,Ramsey-Huang,Warszawa,11656.0,19747.0,"Python,SQL,Docker",15701.5
+Data Analyst,Miller-Sullivan,Wrocław,13805.0,17589.0,"SQL,Docker,SQL",15697.0
+Backend Developer,Boone-Lindsey,Kraków,9356.0,16058.0,"Python,SQL,Python,Python,PostgreSQL",12707.0
+Data Engineer,Huerta Inc,Unknown,12448.0,22802.0,"Python,Python,PostgreSQL,Docker",17625.0
+Python Developer,Shaw and Sons,Warszawa,12298.0,23394.0,"Python,Docker,Python,docker,Python",17846.0
+Backend Developer,Ramsey-Maddox,Gdańsk,9650.0,20742.0,"SQL,docker,SQL",15196.0
+Backend Developer,Navarro Inc,Gdańsk,17745.0,24171.0,"docker,Python",20958.0
+Backend Developer,"Robinson, Rogers and Shannon",Wrocław,15797.0,24702.0,"SQL,Python",20249.5
+BI Developer,"West, Obrien and Barton",Warszawa,16521.0,20364.0,"Python,Docker,Python",18442.5
+BI Developer,"Downs, Reyes and Brown",Gdańsk,9390.0,16258.0,"SQL,docker,PostgreSQL",12824.0
+Backend Developer,Mcdowell PLC,Unknown,8004.0,12610.0,"docker,SQL",10307.0
+Data Analyst,Allen-Richard,Kraków,12514.0,21905.0,"SQL,PostgreSQL",17209.5
+Python Developer,"Keith, Reeves and Contreras",Warszawa,12286.0,15030.0,"SQL,SQL,SQL,docker",13658.0
+Backend Developer,"Duffy, Mosley and Smith",Wrocław,9313.0,20136.0,"docker,PostgreSQL",14724.5
+Python Developer,Burke PLC,Kraków,15363.0,20740.0,"SQL,Python",18051.5
+BI Developer,"May, Jones and Marquez",Unknown,10946.0,20791.0,"docker,PostgreSQL,Python",15868.5
+Backend Developer,"Jordan, Gonzales and Miller",Wrocław,11047.0,14487.0,"SQL,SQL,PostgreSQL,Python",12767.0
+Backend Developer,Rowe PLC,Gdańsk,8441.0,14131.0,"SQL,PostgreSQL,docker,Python,Python",11286.0
+Data Engineer,Campos Group,Poznań,13465.0,16556.0,"SQL,docker",15010.5
+Python Developer,Turner-Lindsey,Kraków,17530.0,27315.0,"Python,Python,docker,PostgreSQL,SQL",22422.5
+Python Developer,Byrd-Thomas,Kraków,12193.0,16331.0,"SQL,Python,Python,Docker,Python",14262.0
+BI Developer,"Jenkins, Palmer and Mcgee",Wrocław,17006.0,20704.0,"SQL,SQL",18855.0
+Python Developer,"Phillips, Powell and Washington",Kraków,17600.0,23654.0,"Python,SQL,SQL,Python",20627.0
+Backend Developer,"Pierce, Daniels and Woodward",Warszawa,10797.0,14644.0,"SQL,PostgreSQL,docker,Python,Docker",12720.5
+Data Analyst,Downs Ltd,Warszawa,8147.0,11569.0,"Python,Docker",9858.0
+Data Engineer,Gomez Ltd,Warszawa,12931.0,15525.0,"SQL,SQL,docker,Python",14228.0
+BI Developer,Adkins Ltd,Wrocław,12268.0,14583.0,"Docker,Python",13425.5
+Data Engineer,"Wilson, Nguyen and White",Wrocław,9870.0,20951.0,"Python,SQL,SQL",15410.5
+Data Analyst,Browning-Johnson,Unknown,15409.0,21422.0,"Python,Docker,Python",18415.5
+Backend Developer,Hernandez LLC,Wrocław,16382.0,24828.0,"Python,SQL,Docker,docker",20605.0
+Data Analyst,Spears and Sons,Warszawa,13492.0,21364.0,"Python,SQL",17428.0
+Python Developer,Swanson-Johnson,Gdańsk,9478.0,16506.0,"Python,PostgreSQL,docker",12992.0
+Backend Developer,Moreno-Lynch,Wrocław,9475.0,20107.0,"docker,SQL,Python",14791.0
+Data Analyst,"Huffman, Young and Smith",Poznań,9236.0,15675.0,"Python,Python,docker",12455.5
+Data Engineer,"Mooney, Porter and Olson",Kraków,15324.0,27067.0,"Python,Docker,SQL,PostgreSQL",21195.5
+BI Developer,"Scott, Rocha and Moody",Gdańsk,16505.0,18997.0,"Python,PostgreSQL,SQL",17751.0
+BI Developer,"Phillips, Miller and Bailey",Gdańsk,9362.0,20043.0,"Python,Docker,Python,SQL",14702.5
+Data Engineer,Brooks-Smith,Gdańsk,13048.0,16714.0,"Python,PostgreSQL,SQL,Python,Python",14881.0
+Python Developer,Anderson-Taylor,Unknown,8936.0,16784.0,"SQL,Docker,Python,PostgreSQL,SQL",12860.0
+Python Developer,"Hall, Potter and Watkins",Poznań,10207.0,21622.0,"docker,SQL",15914.5
+BI Developer,Cuevas Ltd,Kraków,10634.0,17458.0,"Python,docker,Python,Python",14046.0
+Data Engineer,"Trevino, Ryan and Cannon",Kraków,14438.0,22297.0,"Python,Python",18367.5
+Data Engineer,Stanton-Ramos,Kraków,17931.0,27816.0,"PostgreSQL,Python,SQL,docker,Docker",22873.5
+Backend Developer,Lopez Inc,Warszawa,9366.0,11540.0,"Python,SQL,SQL",10453.0
+BI Developer,Rhodes-Hernandez,Kraków,8775.0,16584.0,"Python,Python,SQL,Docker,Python",12679.5
+Backend Developer,Arnold-George,Poznań,13385.0,21085.0,"Python,Docker,docker",17235.0
+Data Analyst,Zimmerman-Franklin,Poznań,9393.0,14064.0,"SQL,Python,SQL",11728.5
+Python Developer,"Adams, Gonzales and Garcia",Poznań,16486.0,22929.0,"Python,SQL,PostgreSQL",19707.5
+Backend Developer,"Landry, Sparks and Craig",Wrocław,11738.0,20280.0,"Python,docker",16009.0
+Backend Developer,Graham Group,Unknown,17522.0,28591.0,"PostgreSQL,SQL,docker",23056.5
+Data Analyst,"Norman, Price and Smith",Unknown,9244.0,18782.0,"SQL,SQL",14013.0
+BI Developer,Bailey and Sons,Gdańsk,13631.0,20648.0,"Python,Docker,Python",17139.5
+BI Developer,Henry-Gonzales,Poznań,12937.0,18350.0,"SQL,Python",15643.5
+BI Developer,"Henderson, Dennis and Jones",Poznań,17961.0,20292.0,"docker,SQL,Python",19126.5
+Python Developer,Mills LLC,Unknown,15288.0,23485.0,"SQL,PostgreSQL,Python,Docker",19386.5
+Data Analyst,Brown-Martin,Gdańsk,11551.0,20565.0,"Python,docker",16058.0
+Python Developer,"Rios, Hernandez and Alexander",Gdańsk,13962.0,20475.0,"Docker,Python,Python,SQL,docker",17218.5
+Data Analyst,"Miller, Bond and Jones",Kraków,13483.0,20299.0,"SQL,Python,Python,Python",16891.0
+Backend Developer,Smith Ltd,Unknown,14959.0,19450.0,"PostgreSQL,SQL,SQL",17204.5
+Backend Developer,Lutz PLC,Gdańsk,17825.0,22409.0,"Python,SQL,Docker,PostgreSQL,Python",20117.0
+Data Engineer,"Hickman, Robinson and Vincent",Wrocław,17649.0,25926.0,"Docker,docker,PostgreSQL,SQL",21787.5
+Data Analyst,"Kent, Nguyen and Hayes",Wrocław,13098.0,22229.0,"Docker,Python",17663.5
+Data Engineer,"Brown, Harmon and Ferguson",Kraków,9408.0,12545.0,"Python,Python",10976.5
+Data Engineer,Bailey-Powers,Gdańsk,8936.0,13038.0,"Python,SQL,Python",10987.0
+Backend Developer,Rogers-Payne,Warszawa,14962.0,25538.0,"Python,PostgreSQL,SQL,Python",20250.0
+BI Developer,"Byrd, Jenkins and Franklin",Warszawa,10472.0,22161.0,"Python,docker,Docker,Python",16316.5
+BI Developer,"Williams, Moss and Johns",Wrocław,14121.0,17866.0,"SQL,PostgreSQL,Docker,SQL",15993.5
+BI Developer,Henry LLC,Wrocław,9608.0,17093.0,"Python,Python,PostgreSQL,SQL",13350.5
+Python Developer,Friedman-Gomez,Unknown,9074.0,17703.0,"docker,Docker,Python",13388.5
+Data Engineer,Walls PLC,Kraków,17965.0,27556.0,"Docker,docker,SQL",22760.5
+BI Developer,Freeman Ltd,Gdańsk,10759.0,15118.0,"Docker,PostgreSQL,Python",12938.5
+Python Developer,Owens PLC,Wrocław,11586.0,19174.0,"Python,Python,Docker,SQL,SQL",15380.0
+Backend Developer,"Shepard, Martinez and Mendez",Poznań,8446.0,20434.0,"Docker,Python",14440.0
+Python Developer,Scott Inc,Poznań,12391.0,24157.0,"SQL,Docker,Python,docker",18274.0
+BI Developer,Dixon-Waller,Wrocław,12060.0,18651.0,"docker,Python,Python,SQL",15355.5
+BI Developer,Graham-Henson,Poznań,15931.0,22135.0,"SQL,Python,SQL,Python,PostgreSQL",19033.0
+BI Developer,Hart PLC,Wrocław,10347.0,19733.0,"Python,SQL,Python,docker",15040.0
+Data Analyst,"Walker, Sullivan and Kennedy",Poznań,8983.0,14386.0,"docker,Python,SQL,SQL,SQL",11684.5
+BI Developer,"David, York and Murphy",Warszawa,11423.0,13527.0,"SQL,PostgreSQL,docker,SQL",12475.0
+BI Developer,"Rowland, Patterson and Wagner",Wrocław,15200.0,25393.0,"Docker,PostgreSQL,Python,Python",20296.5
+Python Developer,Rivers Ltd,Kraków,9715.0,13329.0,"Python,Python,SQL",11522.0
+BI Developer,Hunt Inc,Warszawa,15035.0,23096.0,"SQL,docker,SQL,Python,PostgreSQL",19065.5
+Data Analyst,Anderson Ltd,Unknown,14037.0,19493.0,"Python,SQL,PostgreSQL,SQL",16765.0
+Python Developer,White Inc,Warszawa,12318.0,19815.0,"Python,Python,SQL",16066.5
+Python Developer,Jones and Sons,Gdańsk,15642.0,19940.0,"SQL,SQL,PostgreSQL,Python",17791.0
+Backend Developer,Barnett-Kirk,Wrocław,10822.0,14831.0,"Python,SQL,Docker,docker,PostgreSQL",12826.5
+BI Developer,"Kennedy, Martinez and Gibson",Warszawa,17403.0,19471.0,"SQL,Docker,SQL",18437.0
+Python Developer,Pope-Jennings,Kraków,8861.0,12339.0,"PostgreSQL,Docker,SQL,SQL,SQL",10600.0
+Backend Developer,Kline Ltd,Unknown,11203.0,16101.0,"Python,PostgreSQL,Docker,docker,SQL",13652.0
+Python Developer,"Peters, Brown and Clayton",Kraków,11505.0,18230.0,"Docker,SQL,Python",14867.5
+BI Developer,Adams-Montgomery,Gdańsk,15668.0,21161.0,"Python,SQL",18414.5
+BI Developer,Mathews-Wallace,Gdańsk,16380.0,19568.0,"SQL,SQL",17974.0
+Data Engineer,Davila PLC,Poznań,12805.0,22034.0,"SQL,PostgreSQL,Python,SQL",17419.5
+Data Analyst,Jones and Sons,Wrocław,13649.0,20048.0,"PostgreSQL,SQL,Docker,SQL,docker",16848.5
+BI Developer,Lopez-Carr,Gdańsk,16377.0,26175.0,"Docker,Python,docker",21276.0
+BI Developer,Cruz Inc,Warszawa,15138.0,26941.0,"SQL,Python",21039.5
+BI Developer,"Nelson, Brown and Owens",Unknown,13574.0,18902.0,"Python,docker,Docker,PostgreSQL",16238.0
+Data Engineer,Dunn-Calhoun,Unknown,13750.0,25496.0,"Python,PostgreSQL,docker,SQL",19623.0
+Data Analyst,Wright-Morrison,Unknown,14460.0,22366.0,"docker,SQL,Python",18413.0
+BI Developer,Ramirez PLC,Warszawa,10687.0,16787.0,"docker,Python,SQL,SQL,Python",13737.0
+Backend Developer,"Taylor, Phillips and Cunningham",Kraków,8419.0,18525.0,"Python,Python,SQL,Docker",13472.0
+Data Engineer,Garza-Sosa,Unknown,9422.0,12799.0,"SQL,SQL,PostgreSQL,docker,SQL",11110.5
+Python Developer,Howard Group,Warszawa,11583.0,17912.0,"Docker,SQL,SQL",14747.5
+Data Analyst,"Maxwell, Huber and Clark",Unknown,13558.0,16004.0,"Docker,Python,PostgreSQL,Python,SQL",14781.0
+Data Engineer,Wright Group,Unknown,9313.0,16440.0,"Python,Docker,Python",12876.5
+BI Developer,Kelley Inc,Unknown,15226.0,22866.0,"Python,Docker,SQL,Python",19046.0
+Python Developer,"Barber, Floyd and Barber",Kraków,16023.0,23889.0,"docker,SQL,Docker,Python,SQL",19956.0
+Data Analyst,"Lewis, Peterson and Burton",Gdańsk,11842.0,15175.0,"SQL,PostgreSQL,Python,docker",13508.5
+Python Developer,Smith Ltd,Unknown,11066.0,16639.0,"Python,SQL",13852.5
+Python Developer,Wright Group,Poznań,8472.0,14677.0,"SQL,Python,docker,Docker",11574.5
+Backend Developer,"Smith, Huynh and Griffith",Poznań,16139.0,22293.0,"docker,Docker,Python,SQL",19216.0
+Data Engineer,Harris-Austin,Warszawa,15757.0,22607.0,"Python,docker,Python,PostgreSQL,SQL",19182.0
+Data Engineer,"Barker, Marshall and Swanson",Wrocław,10734.0,16435.0,"SQL,Python,Python,Docker,SQL",13584.5
+BI Developer,"Thomas, Valdez and Smith",Kraków,15582.0,20256.0,"SQL,SQL,Python,SQL",17919.0
+Data Analyst,Trujillo-Bell,Wrocław,8929.0,12153.0,"Docker,SQL,Python,Python,PostgreSQL",10541.0
+Python Developer,Woodward LLC,Wrocław,13496.0,16701.0,"Python,Python,PostgreSQL,SQL,Docker",15098.5
+Data Analyst,"Torres, Harris and Fisher",Poznań,13876.0,21591.0,"docker,SQL,Python",17733.5
+Data Engineer,Sanders-Jones,Warszawa,12634.0,15964.0,"Python,docker,SQL,SQL",14299.0
+Data Analyst,Sharp and Sons,Unknown,13633.0,16498.0,"Python,SQL,Python,Python,docker",15065.5
+Python Developer,Romero-Reese,Unknown,9500.0,18182.0,"Python,SQL,docker,PostgreSQL",13841.0
+Backend Developer,Potter-Ashley,Kraków,8743.0,12326.0,"Python,Python,Python",10534.5
+Data Analyst,Brown-Jenkins,Warszawa,13962.0,22384.0,"SQL,Docker,SQL,docker,Python",18173.0
+Data Engineer,Morris Group,Kraków,14307.0,18397.0,"docker,Docker,SQL,SQL",16352.0
+Data Engineer,Brown Group,Gdańsk,12377.0,21444.0,"PostgreSQL,docker,SQL,SQL",16910.5
+BI Developer,Coleman-Stewart,Kraków,16164.0,18229.0,"SQL,Python,Python",17196.5
+BI Developer,Hernandez-Cameron,Gdańsk,8449.0,18060.0,"Python,Docker,docker,Python,SQL",13254.5
+Data Engineer,Hughes Inc,Unknown,17556.0,22778.0,"Python,Python,SQL",20167.0
+BI Developer,"Ochoa, Huffman and Grimes",Wrocław,12636.0,19740.0,"Python,docker,SQL,SQL",16188.0
+Data Engineer,Sherman-Blackwell,Unknown,11593.0,16646.0,"SQL,docker,SQL,SQL,Python",14119.5
+Backend Developer,"Schmitt, Sullivan and Guzman",Wrocław,15583.0,23506.0,"docker,PostgreSQL,Python,SQL",19544.5
+Data Analyst,"Delacruz, Moore and Jones",Gdańsk,13917.0,23818.0,"Docker,SQL,docker,Python,SQL",18867.5
+Data Engineer,Jones-Martin,Unknown,16848.0,27300.0,"docker,SQL,Python",22074.0
+Data Analyst,"Carpenter, Campbell and Rhodes",Poznań,12103.0,18438.0,"PostgreSQL,SQL",15270.5
+Data Analyst,"Parker, Hamilton and Bennett",Unknown,12101.0,22678.0,"SQL,docker",17389.5
+Data Analyst,Chambers and Sons,Unknown,8898.0,20829.0,"Docker,docker,SQL,PostgreSQL,SQL",14863.5
+BI Developer,Boone-Myers,Gdańsk,15084.0,20607.0,"SQL,SQL,Python,docker",17845.5
+Data Analyst,Vasquez Ltd,Wrocław,16543.0,26116.0,"PostgreSQL,Python",21329.5
+Data Engineer,Bryant LLC,Unknown,10918.0,16001.0,"SQL,Python,Python,SQL,docker",13459.5
+BI Developer,Riley-Riley,Wrocław,15294.0,21497.0,"docker,SQL,Python",18395.5
+Python Developer,"Daniels, Clark and Walker",Gdańsk,15245.0,19398.0,"Docker,docker",17321.5
+BI Developer,Sexton-Taylor,Kraków,8491.0,13542.0,"SQL,docker,Docker,Python",11016.5
+Data Engineer,Allen Inc,Poznań,10647.0,18253.0,"PostgreSQL,Python,Docker",14450.0
+Backend Developer,"Bennett, Wong and Bailey",Wrocław,8002.0,15733.0,"docker,Python,PostgreSQL,Python,Python",11867.5
+Backend Developer,Thomas-Krause,Warszawa,17899.0,26380.0,"PostgreSQL,Python,Python,Python",22139.5
+Backend Developer,"Ross, King and Williams",Kraków,12829.0,20731.0,"Python,Docker",16780.0
+Python Developer,Leon PLC,Poznań,13425.0,18671.0,"Python,PostgreSQL,SQL,Docker,docker",16048.0
+BI Developer,Gomez-Boyle,Warszawa,13139.0,23428.0,"docker,SQL,Python,SQL",18283.5
+BI Developer,Rhodes-Reynolds,Kraków,11872.0,23219.0,"Docker,Python,PostgreSQL",17545.5
+Data Analyst,Vaughn Inc,Poznań,12557.0,23203.0,"SQL,Python,Python,PostgreSQL",17880.0
+Data Analyst,Martinez PLC,Poznań,12561.0,19704.0,"Python,SQL",16132.5
+Data Engineer,"Watkins, Scott and Johnson",Warszawa,14015.0,21653.0,"Python,PostgreSQL,Python,SQL",17834.0
+Python Developer,"Wilson, Griffin and Decker",Gdańsk,16817.0,24421.0,"docker,Python",20619.0
+Backend Developer,Gonzalez-Simmons,Unknown,8127.0,11363.0,"PostgreSQL,SQL",9745.0
+Backend Developer,Jones LLC,Warszawa,8185.0,12645.0,"Docker,PostgreSQL,SQL,Python",10415.0
+Data Engineer,Bell PLC,Wrocław,11985.0,18930.0,"Python,PostgreSQL,Python,Docker",15457.5
+Backend Developer,Morris Group,Gdańsk,15745.0,27676.0,"SQL,PostgreSQL,Python",21710.5
+Data Engineer,Newman PLC,Poznań,10601.0,22298.0,"SQL,SQL,PostgreSQL,docker",16449.5
+Data Engineer,Duncan PLC,Warszawa,9553.0,12823.0,"PostgreSQL,SQL",11188.0
+Backend Developer,"Rodriguez, Garrett and Porter",Unknown,9977.0,21029.0,"Docker,SQL",15503.0
+Backend Developer,"Waters, Nichols and Hull",Gdańsk,17626.0,29434.0,"Docker,PostgreSQL,SQL",23530.0
+Data Engineer,Lawson LLC,Gdańsk,8729.0,18754.0,"Docker,SQL,docker",13741.5
+Backend Developer,Jones-Roberts,Poznań,17214.0,21879.0,"SQL,Python,docker,PostgreSQL",19546.5
+Data Analyst,Hill-Miller,Poznań,11648.0,15051.0,"SQL,Python",13349.5
+BI Developer,Brown Inc,Poznań,12558.0,15968.0,"SQL,Python,Docker",14263.0
+Python Developer,Sanchez-Wright,Poznań,11177.0,13495.0,"docker,SQL,SQL,Python,SQL",12336.0
+Python Developer,"Nelson, Carroll and White",Wrocław,11765.0,15122.0,"SQL,PostgreSQL,docker",13443.5
+Python Developer,Anderson PLC,Gdańsk,10992.0,19338.0,"SQL,SQL,docker",15165.0
+Data Engineer,"Sanchez, Stevens and Smith",Unknown,8723.0,11703.0,"SQL,SQL,Docker",10213.0
+Data Engineer,Velazquez-Tran,Unknown,10921.0,19743.0,"SQL,Python,SQL",15332.0
+Backend Developer,"Smith, Duncan and Lopez",Warszawa,8023.0,19974.0,"SQL,Python",13998.5
+Data Analyst,Oneal and Sons,Poznań,16899.0,28173.0,"Python,Python",22536.0
+Data Engineer,"Patton, Smith and Owens",Unknown,14447.0,18176.0,"Docker,Python",16311.5
+Backend Developer,Barber Inc,Gdańsk,8420.0,12206.0,"Docker,PostgreSQL",10313.0
+Python Developer,Weber Inc,Poznań,11252.0,21031.0,"SQL,Python,PostgreSQL,SQL",16141.5
+Data Engineer,"Martinez, Parker and Hayes",Kraków,12494.0,17701.0,"docker,Python,SQL,PostgreSQL,Python",15097.5
+BI Developer,"Medina, King and Robinson",Kraków,17756.0,25435.0,"Docker,docker",21595.5
+Data Engineer,Browning-Wiley,Wrocław,13569.0,19314.0,"Python,docker",16441.5
+Python Developer,Chavez-Brooks,Kraków,17645.0,27393.0,"SQL,Python,Python",22519.0
+Data Engineer,Arnold Ltd,Unknown,8657.0,18854.0,"SQL,SQL,Python",13755.5
+Python Developer,"Todd, Schneider and Mcdonald",Unknown,12648.0,19698.0,"Python,PostgreSQL,SQL,Python,docker",16173.0
+Backend Developer,Owen Ltd,Poznań,9120.0,17437.0,"Python,SQL",13278.5
+Backend Developer,Jackson Group,Poznań,13317.0,24619.0,"PostgreSQL,Docker,SQL",18968.0
+Data Engineer,"Nguyen, Tate and Foster",Unknown,15414.0,26044.0,"SQL,Python,PostgreSQL",20729.0
+Python Developer,Ayala PLC,Gdańsk,8051.0,15730.0,"SQL,docker,SQL",11890.5
+BI Developer,Garza Inc,Kraków,14171.0,25015.0,"SQL,Python",19593.0
+Python Developer,"Trevino, Gallagher and Harris",Wrocław,11825.0,16944.0,"SQL,docker,SQL,Python",14384.5
+Data Engineer,"Reyes, Taylor and Avila",Gdańsk,11482.0,16744.0,"PostgreSQL,SQL,Python,Python,SQL",14113.0
+BI Developer,Hall PLC,Gdańsk,10793.0,19191.0,"SQL,Python,SQL,Python",14992.0
+Backend Developer,Hartman-Davis,Unknown,11710.0,20730.0,"SQL,Python",16220.0
+BI Developer,Lewis LLC,Warszawa,10617.0,14438.0,"docker,SQL,Python,Python,Docker",12527.5
+Python Developer,Bullock-Washington,Poznań,8936.0,15062.0,"SQL,Python",11999.0
+Data Engineer,"Chavez, Orozco and Watson",Poznań,10770.0,14569.0,"docker,PostgreSQL,Python",12669.5
+Backend Developer,Long-Jones,Poznań,9744.0,12168.0,"docker,Python,PostgreSQL,SQL,Python",10956.0
+Data Engineer,Brown Inc,Wrocław,9523.0,19851.0,"Python,SQL,docker,Python",14687.0
+Data Engineer,"Wright, Arnold and Jenkins",Poznań,12032.0,16048.0,"Python,Python,SQL,docker,SQL",14040.0
+BI Developer,Gray-Herrera,Warszawa,10432.0,15535.0,"Python,SQL,SQL,Docker,Python",12983.5
+Backend Developer,"Duffy, Kane and Thompson",Wrocław,17361.0,28501.0,"PostgreSQL,Docker,SQL,Python,Python",22931.0
+BI Developer,Lewis-Sexton,Poznań,10737.0,13441.0,"SQL,PostgreSQL,Python",12089.0
+Backend Developer,Jordan-Haley,Wrocław,9266.0,17528.0,"Python,Docker,PostgreSQL,SQL,SQL",13397.0
+Backend Developer,"Rivera, Sampson and Stevens",Wrocław,17077.0,23228.0,"docker,SQL,SQL",20152.5
+Data Engineer,"Howard, Hale and Kaufman",Unknown,14876.0,22618.0,"Python,Docker,SQL,SQL,Python",18747.0
+Data Engineer,Griffin-Herrera,Wrocław,9813.0,12016.0,"PostgreSQL,SQL,docker,Docker,SQL",10914.5
+Data Analyst,"Weeks, Smith and Garcia",Poznań,10524.0,14738.0,"SQL,Python,PostgreSQL,SQL",12631.0
+Python Developer,"Simon, Blackburn and Brown",Kraków,11205.0,19746.0,"docker,Python,Python",15475.5
+BI Developer,"Peters, Martin and Ruiz",Wrocław,10426.0,20158.0,"SQL,Docker",15292.0
+BI Developer,Smith-Hill,Unknown,15365.0,23887.0,"Python,Docker,Python,SQL,Python",19626.0
+Data Analyst,Beck-Hamilton,Warszawa,16615.0,18667.0,"PostgreSQL,Python",17641.0
+Data Analyst,Atkinson and Sons,Unknown,12779.0,24460.0,"SQL,SQL",18619.5
+Data Engineer,Perkins-Roberts,Wrocław,17458.0,21384.0,"Python,PostgreSQL",19421.0
+Data Analyst,Bradshaw-Davis,Gdańsk,13993.0,24285.0,"Python,PostgreSQL,SQL",19139.0
+Backend Developer,Phillips-Stout,Gdańsk,14912.0,20287.0,"Python,PostgreSQL",17599.5
+Data Analyst,Baker and Sons,Poznań,13473.0,17036.0,"docker,Python,Python,SQL,PostgreSQL",15254.5
+Data Analyst,Clayton Ltd,Poznań,8123.0,12182.0,"SQL,Docker",10152.5
+BI Developer,Brady Group,Kraków,11822.0,21607.0,"Docker,Python",16714.5
+Backend Developer,Hill PLC,Unknown,15689.0,27022.0,"docker,Python,SQL,SQL",21355.5
+Python Developer,"Douglas, Palmer and Williams",Wrocław,17824.0,29150.0,"Python,PostgreSQL,SQL,docker",23487.0
+Backend Developer,"Cline, Richardson and Harris",Wrocław,11539.0,16696.0,"Python,Python",14117.5
+BI Developer,"Hodge, Ibarra and Lee",Warszawa,14538.0,24234.0,"Python,docker,SQL",19386.0
+Data Engineer,Gordon-Davis,Wrocław,16618.0,26304.0,"Python,Python,SQL,SQL",21461.0
+Python Developer,Ward and Sons,Kraków,12357.0,23277.0,"PostgreSQL,SQL,Python",17817.0
+Python Developer,"Arias, Lyons and Lopez",Poznań,8394.0,11281.0,"Docker,Python,Python,SQL",9837.5
+BI Developer,"James, Flynn and Smith",Unknown,14129.0,16720.0,"SQL,docker,Python,Docker,PostgreSQL",15424.5
+BI Developer,Chen-King,Poznań,15690.0,25127.0,"SQL,docker,SQL",20408.5
+BI Developer,Phillips PLC,Poznań,8273.0,16849.0,"PostgreSQL,Python",12561.0
+Data Engineer,Richardson-Grant,Kraków,8591.0,16889.0,"Python,docker,Docker",12740.0
+Backend Developer,Vasquez LLC,Poznań,10787.0,20843.0,"Python,SQL,SQL",15815.0
+Backend Developer,Perez-Gonzales,Unknown,8539.0,11301.0,"PostgreSQL,Python,SQL,docker,Python",9920.0
+Data Analyst,"Bishop, Gill and Lawson",Gdańsk,8323.0,13268.0,"PostgreSQL,Docker,docker,Python,Python",10795.5
+Python Developer,Molina LLC,Poznań,8827.0,18775.0,"docker,Python,PostgreSQL,SQL",13801.0
+Data Engineer,Norton-Moore,Unknown,17873.0,26549.0,"SQL,SQL,Python,Python",22211.0
+Data Analyst,Medina-Wise,Poznań,15803.0,24617.0,"Docker,Python",20210.0
+BI Developer,"Navarro, Robinson and Shannon",Unknown,17973.0,25917.0,"Docker,PostgreSQL,SQL,Python,docker",21945.0
+Backend Developer,Stuart-Hernandez,Gdańsk,15107.0,22973.0,"SQL,Python,Docker,Python,SQL",19040.0
+Backend Developer,Frazier-Preston,Gdańsk,9460.0,21065.0,"SQL,Python,docker,PostgreSQL",15262.5
+Backend Developer,"Stewart, Elliott and Stone",Warszawa,14957.0,26843.0,"Python,docker,SQL",20900.0
+Data Engineer,"Brooks, Malone and Allen",Unknown,13101.0,15923.0,"docker,Python",14512.0
+BI Developer,Small Ltd,Poznań,16127.0,21505.0,"SQL,Python,SQL,PostgreSQL,SQL",18816.0
+Data Engineer,Rodriguez-Woods,Gdańsk,11610.0,15362.0,"SQL,Docker,Python,PostgreSQL,SQL",13486.0
+Data Analyst,"Phillips, Scott and Rodriguez",Kraków,16081.0,21261.0,"Docker,SQL",18671.0
+Python Developer,Hill Inc,Gdańsk,13861.0,25206.0,"SQL,SQL,SQL,docker",19533.5
+BI Developer,Campbell Group,Unknown,14695.0,16720.0,"Python,SQL",15707.5
+Backend Developer,"Taylor, Phillips and Roberts",Wrocław,17811.0,20531.0,"SQL,docker,Python,PostgreSQL",19171.0
+Data Analyst,Jackson Ltd,Kraków,11013.0,21950.0,"PostgreSQL,Python,docker,SQL,Python",16481.5
+Data Engineer,Chandler Inc,Unknown,11707.0,22865.0,"SQL,docker,PostgreSQL,Python,SQL",17286.0
+BI Developer,Anderson-Livingston,Warszawa,12726.0,22647.0,"Python,SQL",17686.5
+BI Developer,"Moore, Stephens and Wright",Wrocław,10514.0,21722.0,"SQL,Python,docker,Python",16118.0
+BI Developer,Murray-Cunningham,Wrocław,10459.0,20349.0,"docker,Docker,PostgreSQL",15404.0
+BI Developer,Robertson-Merritt,Warszawa,12893.0,22803.0,"PostgreSQL,Python,SQL",17848.0
+Data Analyst,Simmons-Krueger,Unknown,13602.0,19119.0,"SQL,Python,Python,docker",16360.5
+Backend Developer,Hull Group,Poznań,16726.0,20731.0,"Python,SQL,SQL,Docker",18728.5
+BI Developer,"Hurst, Woodward and Davis",Gdańsk,15130.0,21093.0,"Python,Python",18111.5
+Data Engineer,Cook-Stark,Kraków,9092.0,11932.0,"SQL,Python,SQL,docker",10512.0
+Backend Developer,Davis-Robinson,Poznań,10647.0,13994.0,"PostgreSQL,Python,Python,SQL,Python",12320.5
+Python Developer,Bryant-Bell,Wrocław,9068.0,11764.0,"SQL,SQL,SQL",10416.0
+Data Analyst,Robinson-Williamson,Poznań,11234.0,21454.0,"SQL,Python",16344.0
+Data Analyst,Hamilton-Fox,Kraków,16262.0,19543.0,"SQL,docker,Python",17902.5
+Data Engineer,Adams LLC,Poznań,13063.0,20930.0,"SQL,Python",16996.5
+BI Developer,Johnson Ltd,Wrocław,9330.0,17440.0,"Python,Python",13385.0
+Python Developer,Williams and Sons,Kraków,16847.0,28135.0,"Python,SQL",22491.0
+Backend Developer,"Kennedy, Mendoza and Newton",Poznań,15523.0,20738.0,"PostgreSQL,Python",18130.5
+Data Analyst,Gonzales-Ball,Warszawa,16070.0,25693.0,"Python,Docker,PostgreSQL,docker",20881.5
+Backend Developer,Morales LLC,Warszawa,14067.0,20548.0,"SQL,SQL",17307.5
+Python Developer,Hughes Inc,Wrocław,12709.0,20209.0,"Python,Python,docker,PostgreSQL,SQL",16459.0
+Python Developer,Alvarado-Gray,Wrocław,17364.0,25567.0,"Python,SQL",21465.5
+BI Developer,Adams-Boone,Poznań,12867.0,24118.0,"PostgreSQL,SQL,Python,SQL,Python",18492.5
+Backend Developer,Castillo Inc,Wrocław,13005.0,22218.0,"docker,Docker,SQL,Python",17611.5
+Backend Developer,Burns-Kramer,Wrocław,12434.0,18610.0,"SQL,Docker,PostgreSQL",15522.0
+Python Developer,Hernandez-Short,Wrocław,13430.0,19432.0,"docker,PostgreSQL,SQL",16431.0
+Data Engineer,Sampson and Sons,Warszawa,15581.0,18554.0,"Docker,docker",17067.5
+BI Developer,Robertson LLC,Wrocław,17002.0,20922.0,"Python,SQL",18962.0
+Backend Developer,"Forbes, Lopez and Patton",Unknown,16462.0,21115.0,"SQL,Python,Python",18788.5
+Data Analyst,"Castaneda, Knight and Marquez",Wrocław,9870.0,13624.0,"Python,SQL,Python",11747.0
+Data Engineer,Lewis LLC,Warszawa,17231.0,23384.0,"Python,Python,PostgreSQL",20307.5
+Backend Developer,"Carrillo, Tucker and Manning",Kraków,17870.0,22238.0,"Python,docker,SQL,Python,Docker",20054.0
+Data Engineer,Haley Ltd,Warszawa,9617.0,20120.0,"Python,Docker",14868.5
+Data Analyst,White Ltd,Warszawa,14010.0,23757.0,"Docker,Python,SQL,Python",18883.5
+Data Analyst,Lewis-Chan,Warszawa,10878.0,17009.0,"SQL,Docker,Python,PostgreSQL",13943.5
+Data Analyst,"Fisher, Woods and Gallegos",Warszawa,8113.0,13879.0,"Python,Docker,docker,Python,PostgreSQL",10996.0
+Data Analyst,Kim-Sawyer,Kraków,13452.0,22763.0,"Docker,SQL",18107.5
+Data Engineer,Spence-Johnson,Warszawa,9988.0,17730.0,"Python,SQL,SQL",13859.0
+Backend Developer,Moore PLC,Gdańsk,11519.0,18616.0,"Python,SQL,Python",15067.5
+Backend Developer,Scott-Jacobs,Warszawa,14867.0,23425.0,"Python,docker,PostgreSQL",19146.0
+Python Developer,"Davis, Davis and Parker",Gdańsk,14474.0,21440.0,"docker,Python",17957.0
+Data Engineer,Thomas Inc,Unknown,11705.0,22849.0,"SQL,docker,Python",17277.0
+Python Developer,James-Booth,Gdańsk,12325.0,15525.0,"SQL,Python",13925.0
+Data Engineer,"White, Gomez and Gonzalez",Unknown,12309.0,22972.0,"SQL,Python",17640.5
+Backend Developer,Elliott Inc,Poznań,17043.0,20794.0,"Python,Python,Python,Docker,docker",18918.5
+BI Developer,Marquez Inc,Unknown,13745.0,24897.0,"SQL,docker,SQL,PostgreSQL",19321.0
+Data Engineer,Walker-Evans,Unknown,14516.0,20907.0,"Python,Python",17711.5
+Data Analyst,"Johnson, Lam and Fowler",Wrocław,15441.0,20332.0,"docker,Docker,Python,SQL",17886.5
+Backend Developer,"Cox, Martinez and Salazar",Warszawa,15011.0,19282.0,"Python,Python,Docker",17146.5
+Data Engineer,Gardner-Pierce,Gdańsk,12554.0,16298.0,"Python,SQL,Python,SQL",14426.0
+Python Developer,"Moon, Cameron and Walker",Poznań,8529.0,18540.0,"SQL,SQL,Python,Python",13534.5
+Python Developer,"Schneider, Adams and Stein",Warszawa,15863.0,26149.0,"Docker,SQL,Python,PostgreSQL,Python",21006.0
+Python Developer,Mcdonald-Kelley,Warszawa,9873.0,16965.0,"Docker,SQL",13419.0
+Data Engineer,Marshall Group,Kraków,8708.0,20446.0,"Python,Docker,SQL,Python",14577.0
+Data Engineer,Haney Group,Gdańsk,16147.0,27364.0,"SQL,Python,SQL,PostgreSQL",21755.5
+Backend Developer,"Miller, Jennings and Adams",Warszawa,14424.0,22379.0,"docker,SQL,SQL,Docker,Python",18401.5
+Python Developer,"Smith, Hickman and Cross",Poznań,16333.0,20592.0,"docker,Docker",18462.5
+Backend Developer,Bryant Ltd,Gdańsk,13016.0,16736.0,"SQL,SQL,Python,PostgreSQL,Docker",14876.0
+Data Engineer,Acevedo-Jordan,Warszawa,15535.0,22997.0,"Python,SQL,docker,SQL,Docker",19266.0
+Backend Developer,Lucero-Craig,Warszawa,9239.0,15679.0,"PostgreSQL,SQL,SQL,Python",12459.0
+Data Engineer,Gilbert Ltd,Poznań,11012.0,13209.0,"SQL,Python,Python,SQL",12110.5
+Python Developer,"Jensen, Guerrero and Marsh",Poznań,14761.0,17300.0,"SQL,Python,Python,PostgreSQL,docker",16030.5
+Backend Developer,Wood LLC,Unknown,17135.0,23901.0,"Docker,SQL",20518.0
+Data Engineer,"Peterson, Lawrence and Henry",Warszawa,10380.0,16554.0,"Python,Docker,Python",13467.0
+Backend Developer,Copeland-Weiss,Warszawa,14698.0,26350.0,"SQL,Docker,Python,Python,SQL",20524.0
+Backend Developer,Schmidt-Hale,Warszawa,12938.0,15620.0,"Docker,Python,SQL,PostgreSQL,SQL",14279.0
+Data Analyst,Williams Ltd,Kraków,16206.0,20428.0,"Python,Docker,PostgreSQL",18317.0
+Data Engineer,"Nelson, Cox and Webb",Wrocław,17761.0,29741.0,"docker,PostgreSQL,SQL",23751.0
+Backend Developer,Padilla-Miller,Warszawa,11279.0,14886.0,"SQL,PostgreSQL,Python,Docker",13082.5
+Backend Developer,Kennedy Inc,Gdańsk,16992.0,19936.0,"Python,Python,SQL",18464.0
+Data Analyst,Poole-Scott,Wrocław,10441.0,17759.0,"SQL,PostgreSQL,SQL",14100.0
+Data Analyst,"Johnson, Charles and Freeman",Poznań,10333.0,16946.0,"SQL,PostgreSQL",13639.5
+Backend Developer,Carroll Ltd,Poznań,15175.0,21697.0,"Python,SQL,Python",18436.0
+Data Engineer,Rodriguez Group,Gdańsk,12901.0,22678.0,"SQL,docker",17789.5
+Data Analyst,"Hernandez, Marshall and Lewis",Unknown,9962.0,15284.0,"Docker,PostgreSQL,Python,docker",12623.0
+Data Analyst,Fox-Macdonald,Kraków,11247.0,14464.0,"SQL,Docker,Python,Python",12855.5
+BI Developer,Ross-Stephens,Warszawa,17742.0,22336.0,"SQL,Docker",20039.0
+BI Developer,"Brown, Green and Moss",Kraków,17655.0,26454.0,"SQL,SQL,docker,Docker,Python",22054.5
+Data Engineer,Castillo Inc,Poznań,11332.0,21295.0,"docker,SQL",16313.5
+Data Analyst,Johnson-Short,Unknown,12001.0,22980.0,"Python,SQL",17490.5
+Data Analyst,Cobb-Trujillo,Unknown,9290.0,15826.0,"SQL,SQL,Python",12558.0
+Python Developer,Pennington and Sons,Wrocław,14386.0,21128.0,"docker,Python,SQL",17757.0
+BI Developer,"Fernandez, Robinson and Clark",Warszawa,13208.0,17909.0,"SQL,SQL,Python,SQL,Docker",15558.5
+BI Developer,Garrison and Sons,Kraków,17846.0,20585.0,"Docker,SQL,Python,SQL,Python",19215.5
+Python Developer,Rollins-Long,Gdańsk,10780.0,13003.0,"Docker,SQL,SQL",11891.5
+Python Developer,Wu Inc,Poznań,12571.0,16752.0,"Python,Python,SQL,docker",14661.5
+BI Developer,Wilkinson-Martinez,Gdańsk,10525.0,13115.0,"Python,PostgreSQL,SQL",11820.0
+Backend Developer,Garcia-Hess,Unknown,15310.0,21849.0,"SQL,docker,Docker,Python,PostgreSQL",18579.5
+Data Engineer,Diaz-Gray,Gdańsk,10473.0,12953.0,"Docker,SQL,docker,PostgreSQL,Python",11713.0
+Data Analyst,Andersen Group,Kraków,15210.0,17497.0,"Docker,SQL,docker",16353.5
+Backend Developer,Baker Ltd,Kraków,12048.0,16503.0,"Docker,SQL,Python",14275.5
+Python Developer,Bryan Group,Kraków,10987.0,20993.0,"docker,Python",15990.0
+BI Developer,"Glass, Johnson and Klein",Gdańsk,9705.0,19747.0,"PostgreSQL,SQL,SQL,SQL",14726.0
+Data Engineer,Williams-Lambert,Poznań,14261.0,20639.0,"Python,PostgreSQL",17450.0
+Data Analyst,Roberts-Montes,Wrocław,15718.0,19700.0,"Docker,SQL,PostgreSQL,SQL,Python",17709.0
+BI Developer,Ward and Sons,Unknown,10469.0,18812.0,"Docker,Python,SQL",14640.5
+BI Developer,"Mclaughlin, Steele and Downs",Poznań,10713.0,13917.0,"Python,Docker",12315.0
+Backend Developer,Rodriguez-Fox,Unknown,12308.0,16670.0,"Docker,Python,SQL,Python",14489.0
+Data Analyst,"Nguyen, Ramirez and Day",Wrocław,13653.0,17317.0,"Python,PostgreSQL,Docker,SQL",15485.0
+BI Developer,"Stewart, Jones and Levy",Gdańsk,17153.0,24040.0,"Python,Python,SQL",20596.5
+Data Analyst,"Wilkins, Gordon and Cohen",Warszawa,10006.0,12316.0,"Docker,SQL,Python,SQL",11161.0
+Data Analyst,Murray Inc,Wrocław,10781.0,17753.0,"Python,SQL,docker,PostgreSQL,SQL",14267.0
+Python Developer,Villarreal-Harrell,Unknown,10524.0,17441.0,"PostgreSQL,SQL",13982.5
+Data Engineer,"Brown, Martinez and Sosa",Unknown,13610.0,21022.0,"PostgreSQL,Python,SQL",17316.0
+BI Developer,"Mullins, Howell and Collins",Unknown,8238.0,16592.0,"PostgreSQL,Python",12415.0
+Python Developer,"Stevens, Donovan and Thompson",Unknown,10472.0,16478.0,"docker,Python,Python,SQL,Docker",13475.0
+Data Analyst,Larson Group,Poznań,15154.0,19618.0,"Python,Python,Docker,SQL,Python",17386.0
+Python Developer,"Lopez, Walker and Martin",Warszawa,12526.0,20214.0,"SQL,SQL,SQL,Python,Python",16370.0
+BI Developer,"Martinez, Gonzalez and Burnett",Wrocław,14484.0,18741.0,"SQL,Python",16612.5
+Data Engineer,"Roberts, Vasquez and Johnson",Wrocław,16057.0,18447.0,"Docker,docker,SQL",17252.0
+Python Developer,"Kelley, Kline and Owens",Wrocław,10088.0,15953.0,"Python,Python",13020.5
+Python Developer,Graham-Baker,Warszawa,11970.0,21204.0,"SQL,Python,docker,SQL,Python",16587.0
+BI Developer,Holland-Stokes,Kraków,11540.0,15367.0,"Python,PostgreSQL,docker,Docker,SQL",13453.5
+Backend Developer,"Blake, Hobbs and Cooper",Unknown,16291.0,22370.0,"SQL,Python,Python",19330.5
+Backend Developer,Wells-Thomas,Poznań,15792.0,21354.0,"PostgreSQL,SQL",18573.0
+Python Developer,"Castro, Ramirez and Reed",Gdańsk,16230.0,20058.0,"Docker,SQL,PostgreSQL,Python,Python",18144.0
+Data Analyst,Alexander-Robinson,Wrocław,11797.0,18836.0,"Python,PostgreSQL",15316.5
+BI Developer,"Carpenter, Weaver and Thomas",Kraków,11669.0,19358.0,"PostgreSQL,SQL,SQL,docker",15513.5
+Python Developer,Martinez-Lopez,Wrocław,14728.0,19258.0,"Python,Python,Python",16993.0
+Python Developer,Poole Group,Poznań,12266.0,21776.0,"SQL,docker",17021.0
+Data Engineer,Townsend-Gonzalez,Wrocław,11721.0,18403.0,"Python,SQL",15062.0
+Data Analyst,Kerr and Sons,Poznań,16648.0,26907.0,"docker,Python",21777.5
+Data Engineer,Coleman Inc,Unknown,14670.0,25099.0,"Python,Python",19884.5
+Data Engineer,Smith-Graham,Unknown,10740.0,14827.0,"PostgreSQL,docker,SQL,Python",12783.5
+Data Engineer,Rocha-Jacobson,Wrocław,13018.0,21873.0,"SQL,Docker,Python",17445.5
+BI Developer,"Johnson, Lopez and Mueller",Gdańsk,15519.0,20839.0,"docker,SQL,Python,PostgreSQL,SQL",18179.0
+Data Analyst,Smith and Sons,Kraków,11606.0,19224.0,"docker,Python,Docker,SQL,Python",15415.0
+BI Developer,Brown-Jones,Wrocław,11877.0,21530.0,"docker,Python",16703.5
+Data Analyst,"Gomez, Trujillo and Meza",Warszawa,13561.0,22065.0,"SQL,Python",17813.0
+Python Developer,Hart-Hall,Unknown,8704.0,15059.0,"SQL,Python,SQL,SQL,Python",11881.5
+Data Engineer,"Duke, Calhoun and Reyes",Unknown,12240.0,16590.0,"PostgreSQL,Docker",14415.0
+Data Analyst,"Fletcher, White and Schneider",Unknown,15736.0,21578.0,"SQL,Python,Docker,Python",18657.0
+Python Developer,Wells LLC,Wrocław,17780.0,27906.0,"SQL,Docker,SQL",22843.0
+Python Developer,Phillips Ltd,Wrocław,11512.0,15235.0,"SQL,Python",13373.5
+Backend Developer,Henderson-Sparks,Kraków,15935.0,26733.0,"Python,Docker",21334.0
+BI Developer,Carter-Collier,Wrocław,9693.0,19009.0,"Python,Python,SQL",14351.0
+Backend Developer,Smith-Gibson,Poznań,11785.0,22000.0,"Python,Docker,SQL,PostgreSQL",16892.5
+Python Developer,"Hess, Moore and Brown",Warszawa,12261.0,23272.0,"SQL,SQL,Python,docker,Python",17766.5
+Data Engineer,"Ramos, Harris and Santiago",Poznań,9339.0,16217.0,"Python,docker,Docker",12778.0
+BI Developer,"Richard, Green and Rocha",Wrocław,15142.0,25908.0,"docker,SQL",20525.0
+Data Engineer,"Morgan, Ward and Wolfe",Kraków,14827.0,25094.0,"SQL,Python",19960.5
+Python Developer,Frazier-Anderson,Gdańsk,8305.0,10435.0,"Docker,Python,docker,Python",9370.0
+Python Developer,Hall Inc,Warszawa,9959.0,20369.0,"PostgreSQL,Python,Python,SQL,Python",15164.0
+Backend Developer,Stephens-Harris,Unknown,8526.0,11339.0,"Python,Python,Python",9932.5
+BI Developer,"Wheeler, Johnson and Evans",Poznań,15218.0,26422.0,"Python,PostgreSQL,SQL",20820.0
+Data Analyst,Johnson-Allen,Gdańsk,14731.0,23226.0,"Python,Docker,SQL,SQL,SQL",18978.5
+BI Developer,"Pena, Sullivan and Allen",Kraków,15235.0,20285.0,"Python,Python,Python,docker",17760.0
+BI Developer,"Williams, Stone and Cox",Gdańsk,13535.0,21242.0,"SQL,PostgreSQL,docker,SQL,SQL",17388.5
+Python Developer,Harding-Burch,Gdańsk,10668.0,14354.0,"SQL,Python,SQL,SQL,Python",12511.0
+BI Developer,Kennedy-Hinton,Warszawa,15624.0,21266.0,"Python,docker,SQL,Docker,SQL",18445.0
+Backend Developer,Levine Group,Gdańsk,17515.0,21842.0,"Python,Python",19678.5
+Data Analyst,"Fisher, Chavez and Garcia",Poznań,8795.0,16008.0,"PostgreSQL,Python,docker,Python",12401.5
+Python Developer,"Kelly, Collins and Ortiz",Poznań,9250.0,13657.0,"PostgreSQL,Python,SQL",11453.5
+Backend Developer,"Martin, Smith and Jones",Gdańsk,15339.0,23120.0,"Python,SQL,PostgreSQL",19229.5
+Python Developer,"Hughes, King and Salinas",Wrocław,16148.0,19393.0,"Python,SQL",17770.5
+BI Developer,Morales-Gallagher,Warszawa,17382.0,26225.0,"PostgreSQL,Python,Python",21803.5
+Backend Developer,"Johnson, Beasley and Watson",Wrocław,8287.0,15881.0,"PostgreSQL,Python,Docker,Python",12084.0
+Backend Developer,Anderson-Patel,Warszawa,9015.0,16012.0,"Python,Docker,SQL",12513.5
+Data Engineer,Wall-Garcia,Warszawa,17981.0,23493.0,"PostgreSQL,Python,Docker,Python,docker",20737.0
+BI Developer,"Cook, Juarez and Henry",Gdańsk,11822.0,15841.0,"SQL,Python,SQL,docker,SQL",13831.5
+Backend Developer,Peterson PLC,Unknown,10011.0,14790.0,"SQL,SQL,Python,SQL,Docker",12400.5
+Data Analyst,"Pena, Carter and Harmon",Gdańsk,15882.0,23561.0,"SQL,SQL,SQL",19721.5
+Data Engineer,"Fitzgerald, Mason and Willis",Wrocław,14383.0,17193.0,"Docker,PostgreSQL,Python,SQL,Python",15788.0
+Backend Developer,Madden-Fry,Unknown,16078.0,23876.0,"SQL,Python,Docker,Python,SQL",19977.0
+Data Analyst,Reyes-Mitchell,Unknown,8346.0,19062.0,"docker,SQL,Python,Python,SQL",13704.0
+Data Engineer,Taylor-Brennan,Unknown,11188.0,19286.0,"PostgreSQL,Python",15237.0
+BI Developer,Christensen Group,Poznań,13359.0,23749.0,"Python,PostgreSQL",18554.0
+Backend Developer,"Woods, Nichols and Fox",Wrocław,8045.0,18011.0,"docker,SQL,Python,SQL,Python",13028.0
+Data Analyst,Hall-Johnson,Warszawa,17000.0,24196.0,"PostgreSQL,docker,SQL,Docker,Python",20598.0
+Python Developer,Williams-Mack,Gdańsk,8857.0,15594.0,"SQL,Python,PostgreSQL,Python,SQL",12225.5
+Backend Developer,"Jones, Martinez and Vargas",Gdańsk,13202.0,22163.0,"docker,PostgreSQL,Python,SQL,Python",17682.5
+Data Analyst,"Davis, Thomas and Yang",Unknown,10741.0,20634.0,"Python,PostgreSQL,SQL,SQL",15687.5
+Python Developer,"Kim, Patterson and Jenkins",Wrocław,17498.0,27715.0,"docker,SQL",22606.5
+Data Engineer,Edwards-Johnson,Wrocław,11769.0,18784.0,"Python,Python,Python,docker",15276.5
+BI Developer,Singh Ltd,Unknown,15743.0,19212.0,"PostgreSQL,Docker,Python,docker,SQL",17477.5
+Data Analyst,Davis-Beck,Gdańsk,11188.0,19185.0,"PostgreSQL,Python,SQL,SQL,Python",15186.5
+Backend Developer,"Barnes, Beck and Miranda",Unknown,14777.0,26558.0,"Python,SQL",20667.5
+Backend Developer,Davis Inc,Wrocław,12166.0,17523.0,"Python,SQL,Python,PostgreSQL",14844.5
+Backend Developer,"Ballard, Martinez and May",Kraków,16525.0,27289.0,"Python,Python,docker,Docker,SQL",21907.0
+Data Engineer,Peterson Group,Poznań,9231.0,11432.0,"docker,Python",10331.5
+BI Developer,Williams Inc,Wrocław,15178.0,22419.0,"SQL,Python,Python,PostgreSQL",18798.5
+Data Engineer,Wood-Jones,Wrocław,13762.0,21060.0,"Python,Python",17411.0
+BI Developer,Davis-Harrison,Unknown,17078.0,23244.0,"Python,SQL,SQL,Python,docker",20161.0
+Backend Developer,Dawson-Campbell,Warszawa,8999.0,13236.0,"SQL,Python",11117.5
+Backend Developer,"Gordon, Goodman and Rose",Warszawa,15955.0,21042.0,"Python,PostgreSQL",18498.5
+Python Developer,Wilson-Hampton,Unknown,15472.0,18769.0,"PostgreSQL,Python,Docker",17120.5
+Data Analyst,Miles-Lewis,Wrocław,9080.0,14249.0,"Python,Python,SQL,SQL,PostgreSQL",11664.5
+Data Analyst,Green Ltd,Warszawa,14416.0,23513.0,"Python,SQL",18964.5
+BI Developer,Ruiz LLC,Unknown,9756.0,18305.0,"Docker,SQL",14030.5
+BI Developer,Johnson-Sanchez,Kraków,10660.0,22479.0,"PostgreSQL,Python,SQL,Docker,Python",16569.5
+BI Developer,Stanley Inc,Kraków,10167.0,21572.0,"SQL,PostgreSQL,Python,docker,Python",15869.5
+BI Developer,Simpson and Sons,Wrocław,15946.0,21231.0,"Python,SQL,docker",18588.5
+Data Engineer,"Stuart, Mora and Green",Poznań,8816.0,14950.0,"SQL,SQL,Python,Python",11883.0
+Python Developer,"Lynch, Davis and Gonzales",Gdańsk,13324.0,19336.0,"Python,SQL,SQL",16330.0
+Python Developer,Jones LLC,Unknown,15441.0,20223.0,"SQL,docker",17832.0
+Data Engineer,Bell PLC,Poznań,14623.0,26622.0,"Python,Python",20622.5
+Python Developer,Gordon-Marshall,Warszawa,12406.0,21297.0,"SQL,Python,Python",16851.5
+Data Analyst,Garcia-Barber,Wrocław,14878.0,22360.0,"Docker,Python,SQL,docker,Python",18619.0
+Data Engineer,Peterson-Tanner,Gdańsk,15151.0,26161.0,"SQL,Python,SQL",20656.0
+Python Developer,"Hall, Hall and Espinoza",Warszawa,9806.0,19437.0,"SQL,Docker,SQL,PostgreSQL",14621.5
+Backend Developer,Hood LLC,Gdańsk,11476.0,19971.0,"PostgreSQL,SQL,Python",15723.5
+Data Engineer,Green-David,Poznań,14270.0,21916.0,"docker,Docker,SQL",18093.0
+Data Analyst,"Todd, Hamilton and Kramer",Kraków,15238.0,18223.0,"SQL,Docker",16730.5
+Python Developer,Bowen and Sons,Wrocław,13064.0,16878.0,"Python,PostgreSQL,SQL,Python,Python",14971.0
+Backend Developer,Cherry-Page,Poznań,11928.0,17354.0,"Docker,Python",14641.0
+Data Engineer,Lee PLC,Gdańsk,12128.0,19747.0,"SQL,SQL,Python,Python",15937.5
+Backend Developer,Mayo-Marshall,Poznań,8107.0,10712.0,"Python,SQL",9409.5
+Data Engineer,Bowman Inc,Poznań,13115.0,16666.0,"PostgreSQL,Docker",14890.5
+BI Developer,Evans-Hopkins,Poznań,10410.0,21654.0,"SQL,Docker",16032.0
+Python Developer,Wells Inc,Wrocław,11772.0,15310.0,"Python,SQL",13541.0
+Data Engineer,Vance-Taylor,Wrocław,8875.0,11383.0,"Python,PostgreSQL,SQL",10129.0
+BI Developer,Lamb Ltd,Wrocław,16581.0,26203.0,"SQL,SQL,SQL",21392.0
+BI Developer,"Byrd, Reeves and Payne",Kraków,12808.0,23900.0,"Python,SQL",18354.0
+Python Developer,Rice PLC,Gdańsk,11292.0,17116.0,"Python,docker,Python,SQL,PostgreSQL",14204.0
+Data Analyst,Wilkins Group,Unknown,14385.0,22634.0,"SQL,SQL",18509.5
+Data Engineer,Brown-Bennett,Wrocław,16157.0,18528.0,"SQL,PostgreSQL",17342.5
+Data Engineer,Wilson PLC,Unknown,8047.0,19926.0,"docker,SQL",13986.5
+Data Engineer,Mahoney and Sons,Wrocław,17990.0,28696.0,"PostgreSQL,SQL,Python,Python",23343.0
+Data Analyst,"Morrow, Collins and Miles",Poznań,12926.0,22147.0,"SQL,PostgreSQL,SQL",17536.5
+Backend Developer,"Mitchell, Johnston and Miller",Warszawa,11564.0,22496.0,"SQL,Python,SQL,docker,SQL",17030.0
+Data Analyst,Hunter Ltd,Unknown,14436.0,17795.0,"Python,Python",16115.5
+Data Engineer,Gilbert-Bright,Poznań,12108.0,19851.0,"SQL,docker",15979.5
+Python Developer,Gould-Mcclure,Unknown,8406.0,18236.0,"Python,Python,SQL",13321.0
+BI Developer,Lloyd-Graham,Gdańsk,15242.0,24052.0,"SQL,Docker",19647.0
+Data Engineer,Gonzalez-Best,Poznań,12232.0,21852.0,"Python,SQL,Python,SQL",17042.0
+Backend Developer,Allen Inc,Poznań,12564.0,16497.0,"Docker,Python,SQL,Python,SQL",14530.5
+Data Engineer,Thompson-Price,Gdańsk,17445.0,20323.0,"Docker,Python,PostgreSQL,SQL,Python",18884.0
+Python Developer,Davis LLC,Kraków,11661.0,14479.0,"SQL,Docker",13070.0
+BI Developer,Dunn Group,Wrocław,17120.0,19237.0,"Python,docker,SQL,SQL",18178.5
+BI Developer,Ward Ltd,Poznań,16523.0,26437.0,"Docker,SQL,docker,SQL",21480.0
+Data Analyst,Joseph-Frazier,Kraków,9219.0,14473.0,"Python,PostgreSQL,SQL,Python,docker",11846.0
+Data Analyst,Wood-Abbott,Poznań,15573.0,23805.0,"Python,docker,Python",19689.0
+Backend Developer,Jones-Shaw,Poznań,17740.0,28909.0,"docker,PostgreSQL,Docker,SQL,SQL",23324.5
+BI Developer,Lynch-Patterson,Gdańsk,13863.0,21006.0,"SQL,SQL,Docker,Python",17434.5
+Backend Developer,"Huerta, Garcia and Rose",Kraków,16810.0,23362.0,"Python,PostgreSQL",20086.0
+Python Developer,"Anderson, Hart and Davis",Kraków,13172.0,19206.0,"Python,Python,Docker",16189.0
+Backend Developer,"Clark, Patrick and Burnett",Poznań,9572.0,15810.0,"Python,docker,SQL,Docker",12691.0
+Backend Developer,Vargas and Sons,Unknown,9807.0,16101.0,"SQL,SQL,Docker,Python",12954.0
+Backend Developer,Gardner Ltd,Poznań,13849.0,23945.0,"SQL,docker,PostgreSQL,SQL,SQL",18897.0
+BI Developer,Davis-Wright,Poznań,15558.0,24938.0,"PostgreSQL,SQL,Python,Docker,SQL",20248.0
+Python Developer,"Tucker, Klein and Jensen",Poznań,11971.0,16746.0,"Docker,Python,Python,Python,docker",14358.5
+Python Developer,Bates Group,Gdańsk,14679.0,24039.0,"PostgreSQL,Python,docker,Python,SQL",19359.0
+Backend Developer,Weiss Inc,Wrocław,10814.0,15993.0,"SQL,SQL,PostgreSQL,Docker",13403.5
+Data Engineer,"Dickerson, Craig and Steele",Kraków,14810.0,18903.0,"SQL,Python",16856.5
+Data Analyst,Robinson-Ballard,Wrocław,12809.0,21566.0,"PostgreSQL,SQL,Python,Python,Docker",17187.5
+Data Analyst,Peters-Hill,Wrocław,16799.0,25317.0,"Docker,Python,SQL,Python",21058.0
+Backend Developer,Perkins Group,Poznań,16945.0,20578.0,"PostgreSQL,SQL,docker,SQL,SQL",18761.5
+BI Developer,"Kelly, Gonzalez and Melton",Kraków,10042.0,18470.0,"Python,Python,SQL,PostgreSQL,Python",14256.0
+Backend Developer,"Chaney, Mcdonald and Logan",Kraków,9505.0,17940.0,"SQL,SQL,PostgreSQL,docker",13722.5
+BI Developer,Castro and Sons,Wrocław,8288.0,15731.0,"docker,SQL,PostgreSQL",12009.5
+BI Developer,Rice Group,Poznań,11000.0,15356.0,"SQL,Python,PostgreSQL,Python,docker",13178.0
+Python Developer,Lane Inc,Poznań,14213.0,22964.0,"SQL,docker,Python,PostgreSQL,Docker",18588.5
+Python Developer,Glover and Sons,Gdańsk,9277.0,13352.0,"PostgreSQL,SQL,SQL,Python",11314.5
+Python Developer,Sanchez-Brady,Kraków,9748.0,20011.0,"Python,Docker,SQL,SQL",14879.5
+Python Developer,"Crawford, Sellers and Nelson",Poznań,14957.0,23319.0,"PostgreSQL,Python,SQL",19138.0
+Data Analyst,Lee-Phillips,Warszawa,13746.0,25629.0,"SQL,SQL",19687.5
+Data Analyst,Guerra PLC,Wrocław,10487.0,22115.0,"docker,SQL,SQL,Python,PostgreSQL",16301.0
+Data Engineer,Chan and Sons,Wrocław,17550.0,29096.0,"SQL,PostgreSQL,Python,SQL,docker",23323.0
+Backend Developer,Thomas-Wright,Unknown,17639.0,27479.0,"Python,SQL,Python,Python",22559.0
+Data Engineer,"Ingram, Ho and Williams",Warszawa,9932.0,21891.0,"SQL,SQL,docker,Python",15911.5
+Python Developer,"Williams, Harvey and Owens",Unknown,8140.0,18288.0,"docker,SQL,Docker,Python",13214.0
+Data Analyst,Clay-Vincent,Unknown,13408.0,17371.0,"SQL,Python",15389.5
+BI Developer,"Gomez, Jacobs and Guerrero",Wrocław,14193.0,16612.0,"SQL,Docker,Python,Python,Python",15402.5
+Python Developer,Williams LLC,Unknown,13537.0,24302.0,"Python,docker,SQL",18919.5
+BI Developer,Booker-Anderson,Kraków,12563.0,19755.0,"docker,Python,SQL,PostgreSQL,SQL",16159.0
+Data Analyst,"Maynard, Patrick and Williams",Warszawa,11143.0,21055.0,"Python,docker,Python,SQL,Docker",16099.0
+BI Developer,Merritt Inc,Warszawa,14601.0,21700.0,"SQL,Python,Python",18150.5
+Python Developer,Rojas-Manning,Unknown,10942.0,14622.0,"Python,Python,Python,docker,SQL",12782.0
+BI Developer,Reeves-Frederick,Gdańsk,14203.0,25281.0,"SQL,PostgreSQL,Python,SQL",19742.0
+BI Developer,Walker Group,Warszawa,16982.0,23754.0,"SQL,Python",20368.0
+Python Developer,"Wilson, Alexander and Fox",Kraków,8902.0,17529.0,"PostgreSQL,docker,SQL",13215.5
+Data Analyst,Rowland-Reid,Wrocław,9225.0,18175.0,"docker,Python",13700.0
+Data Analyst,Rogers Inc,Unknown,8658.0,11051.0,"Python,SQL,docker,Python",9854.5
+Python Developer,"Guzman, Jackson and Ferguson",Poznań,16261.0,19579.0,"Python,PostgreSQL,SQL,Python",17920.0
+Backend Developer,"Holland, Carter and Meyers",Poznań,9124.0,13004.0,"SQL,PostgreSQL,docker,Python,SQL",11064.0
+Data Engineer,"Johnston, Bray and Dawson",Kraków,8835.0,11620.0,"SQL,SQL",10227.5
+BI Developer,Trujillo-Hill,Unknown,9432.0,19412.0,"SQL,Python,SQL,Python",14422.0
+Backend Developer,Edwards-Weber,Gdańsk,14644.0,21353.0,"Python,SQL,SQL,Docker,Python",17998.5
+Backend Developer,Watson Ltd,Wrocław,16600.0,25970.0,"SQL,docker,Python,Docker",21285.0
+Data Engineer,Gonzalez-Martinez,Warszawa,12399.0,15289.0,"PostgreSQL,SQL,docker,SQL",13844.0
+BI Developer,Smith LLC,Poznań,13257.0,19545.0,"SQL,SQL",16401.0
+Python Developer,Hampton Inc,Warszawa,8949.0,19491.0,"SQL,SQL,Docker",14220.0
+Data Engineer,"Barnes, Alexander and Hudson",Kraków,8638.0,15346.0,"SQL,Python,PostgreSQL,Docker",11992.0
+Data Engineer,Lawrence Inc,Wrocław,15291.0,22456.0,"Docker,Python,Python,SQL",18873.5
+Data Analyst,Fleming-Harrison,Poznań,10031.0,15216.0,"PostgreSQL,Python,docker,Python",12623.5
+Python Developer,"Morrison, Mendoza and Flores",Wrocław,9339.0,13229.0,"Python,Python,docker,PostgreSQL,SQL",11284.0
+Data Engineer,"Ross, Padilla and Miller",Kraków,15153.0,18481.0,"Python,PostgreSQL",16817.0
+Python Developer,Jefferson PLC,Gdańsk,12258.0,21704.0,"Python,SQL",16981.0
+Data Engineer,Rodriguez Ltd,Kraków,16614.0,19152.0,"SQL,Docker,PostgreSQL,docker,Python",17883.0
+Data Engineer,Wood-Smith,Poznań,15466.0,20955.0,"docker,SQL,SQL",18210.5
+BI Developer,"Ritter, Shields and Carrillo",Wrocław,17212.0,24836.0,"docker,PostgreSQL",21024.0
+Data Engineer,Holmes-Deleon,Wrocław,16862.0,28210.0,"SQL,SQL,SQL",22536.0
+Data Engineer,Cortez-Johnson,Gdańsk,17722.0,28083.0,"Docker,Python",22902.5
+Data Analyst,Wood PLC,Poznań,13728.0,24415.0,"Python,SQL,Python,Docker,Python",19071.5
+Data Engineer,Hamilton-Ibarra,Wrocław,17056.0,22520.0,"Python,Docker,SQL",19788.0
+Data Engineer,Garcia-Li,Gdańsk,17135.0,19903.0,"SQL,Python",18519.0
+Python Developer,Herrera PLC,Unknown,11096.0,18344.0,"SQL,Python,Python",14720.0
+Data Engineer,Horton-Tucker,Gdańsk,10595.0,19729.0,"PostgreSQL,Python,Python,SQL,Python",15162.0
+BI Developer,"Daniels, Johnson and Weber",Unknown,14148.0,22994.0,"SQL,SQL",18571.0
+Python Developer,Deleon Inc,Wrocław,15029.0,25961.0,"SQL,Docker,SQL,Python,Python",20495.0
+BI Developer,Wheeler-Long,Unknown,15877.0,18630.0,"SQL,Python,PostgreSQL,Python,Python",17253.5
+Python Developer,Prince Group,Gdańsk,8519.0,19999.0,"SQL,SQL",14259.0
+Data Engineer,Rivas-Gordon,Unknown,10948.0,18777.0,"SQL,Python",14862.5
+Data Engineer,Mason Inc,Poznań,10724.0,13052.0,"Python,docker",11888.0
+Python Developer,"Rodgers, Brown and Russell",Warszawa,11724.0,21889.0,"Python,PostgreSQL,SQL",16806.5
+Backend Developer,Morgan PLC,Wrocław,12119.0,21563.0,"PostgreSQL,Python",16841.0
+Backend Developer,"Hunter, Lopez and Duran",Kraków,8293.0,16269.0,"Docker,PostgreSQL",12281.0
+Data Engineer,"Williams, Owens and Hanna",Kraków,10786.0,13821.0,"PostgreSQL,docker,SQL,SQL,Python",12303.5
+Data Analyst,Jackson-Hunt,Gdańsk,15779.0,18050.0,"Python,Python",16914.5
+BI Developer,Sosa Group,Poznań,16963.0,28814.0,"Python,Docker",22888.5
+Backend Developer,"Williams, Glenn and Garcia",Gdańsk,11951.0,17013.0,"Python,Python,PostgreSQL",14482.0
+BI Developer,Davis-Watts,Gdańsk,16986.0,19119.0,"docker,Docker,Python",18052.5
+Data Analyst,"Thomas, Cole and Ray",Kraków,13442.0,19068.0,"docker,SQL,Python",16255.0
+Data Analyst,Lynch PLC,Wrocław,13580.0,18127.0,"SQL,SQL",15853.5
+BI Developer,"Fischer, Martin and Gill",Kraków,16326.0,23895.0,"SQL,docker",20110.5
+Data Engineer,Lewis and Sons,Wrocław,15553.0,26710.0,"Python,SQL,SQL",21131.5
+Backend Developer,Moran and Sons,Unknown,16030.0,19009.0,"SQL,docker,SQL,SQL",17519.5
+Data Engineer,"Wilson, Bradley and Cruz",Wrocław,10664.0,19929.0,"Docker,Python",15296.5
+BI Developer,Glenn Inc,Warszawa,14294.0,20082.0,"SQL,Python,SQL",17188.0
+BI Developer,Estes PLC,Wrocław,14847.0,18596.0,"SQL,docker,Python",16721.5
+Python Developer,Best-Garcia,Unknown,12818.0,21468.0,"SQL,Python,SQL,SQL",17143.0
+Python Developer,Hinton-Hahn,Warszawa,9369.0,19107.0,"SQL,Docker,Python",14238.0
+Python Developer,Ashley Group,Unknown,9949.0,18608.0,"SQL,Docker,SQL",14278.5
+Data Engineer,Brown LLC,Wrocław,14650.0,16788.0,"PostgreSQL,Docker,Python,SQL,Python",15719.0
+Data Engineer,"Reyes, James and Glover",Poznań,17798.0,26082.0,"SQL,Python,docker,SQL,Python",21940.0
+Python Developer,Bond Ltd,Poznań,10529.0,21013.0,"docker,SQL,Python",15771.0
+Backend Developer,Boyd-Stephens,Gdańsk,17784.0,26320.0,"docker,SQL,Python,Python,SQL",22052.0
+Python Developer,Lee Inc,Warszawa,17836.0,24714.0,"Python,docker",21275.0
+Backend Developer,Parker-James,Gdańsk,13849.0,23466.0,"docker,SQL",18657.5
+BI Developer,"Holloway, Hernandez and Brown",Wrocław,15175.0,23776.0,"Python,SQL",19475.5
+Data Analyst,Branch-Thomas,Poznań,9212.0,16676.0,"Python,SQL,Python",12944.0
+Python Developer,Olsen-Hernandez,Warszawa,16555.0,22692.0,"SQL,Python",19623.5
+Backend Developer,Andrade and Sons,Gdańsk,11130.0,13148.0,"SQL,Python,Python",12139.0
+BI Developer,Cline Ltd,Kraków,14406.0,17810.0,"SQL,docker",16108.0
+BI Developer,"Hunt, Alvarez and Williams",Poznań,10839.0,13845.0,"SQL,Python,Docker,docker,Python",12342.0
+Data Analyst,Potts-Carroll,Warszawa,12231.0,17998.0,"Python,SQL,Python,SQL",15114.5
+Python Developer,Wells-Quinn,Wrocław,10324.0,16553.0,"Docker,Python,SQL,docker,SQL",13438.5
+Python Developer,Serrano and Sons,Warszawa,8515.0,19460.0,"Python,Python,SQL,PostgreSQL,Docker",13987.5
+Data Analyst,Mcdaniel-Meyer,Warszawa,10032.0,13367.0,"PostgreSQL,Python,SQL,SQL",11699.5
+Data Analyst,"Brown, Schultz and Wong",Kraków,15829.0,26906.0,"Python,Python,SQL,PostgreSQL,docker",21367.5
+Backend Developer,"Clark, Terry and Hayes",Gdańsk,11283.0,18008.0,"SQL,PostgreSQL",14645.5
+Data Analyst,Peterson LLC,Gdańsk,14610.0,17865.0,"docker,SQL,Docker",16237.5
+Python Developer,Wallace-Cook,Wrocław,17406.0,25344.0,"docker,PostgreSQL,Python,Docker,SQL",21375.0
+Backend Developer,"Shelton, Stewart and Porter",Kraków,13864.0,24993.0,"SQL,Python,SQL",19428.5
+BI Developer,Rowe-Rodriguez,Warszawa,13003.0,23733.0,"SQL,Docker,Python,docker,Python",18368.0
+Data Engineer,"Jenkins, Ruiz and Gibson",Kraków,15163.0,19255.0,"PostgreSQL,docker,SQL",17209.0
+Data Engineer,Brown Inc,Poznań,9298.0,15998.0,"SQL,Docker,Python",12648.0
+Data Engineer,"Roberts, Brown and Hall",Wrocław,11776.0,14549.0,"SQL,SQL,Docker",13162.5
+Python Developer,Stark-Warren,Poznań,15378.0,24303.0,"SQL,PostgreSQL",19840.5
+BI Developer,Robertson PLC,Gdańsk,10152.0,13871.0,"Python,Python",12011.5
+Backend Developer,"Armstrong, Cooper and Espinoza",Kraków,11572.0,20241.0,"Docker,Python",15906.5
+BI Developer,Jenkins-Cole,Kraków,14626.0,21710.0,"Python,SQL,SQL,Python",18168.0
+Python Developer,Petty LLC,Warszawa,16247.0,23047.0,"docker,Python",19647.0
+Data Engineer,Gonzales-Ortega,Warszawa,17127.0,20061.0,"SQL,docker,SQL",18594.0
+Python Developer,"Sims, Williams and Hensley",Gdańsk,14736.0,17557.0,"SQL,Python,Python,SQL",16146.5
+Data Engineer,"Smith, Lynch and Summers",Gdańsk,17053.0,19820.0,"Python,SQL",18436.5
+Python Developer,"Warner, Roman and Higgins",Warszawa,17047.0,28093.0,"Python,PostgreSQL",22570.0
+Data Engineer,Hubbard-Liu,Unknown,14091.0,22552.0,"SQL,Python,Docker,SQL",18321.5
+BI Developer,"Douglas, Le and Hardy",Poznań,9991.0,17670.0,"PostgreSQL,Python",13830.5
+Data Analyst,Williams Group,Wrocław,12495.0,17857.0,"Python,SQL",15176.0
+Python Developer,Silva PLC,Kraków,8117.0,10280.0,"docker,Python,SQL",9198.5
+BI Developer,Long Group,Unknown,17028.0,19289.0,"Python,Python,SQL",18158.5
+BI Developer,"Stokes, Zavala and Morris",Kraków,10243.0,13879.0,"Docker,SQL,docker,Python",12061.0
+Data Analyst,Evans-Neal,Unknown,16799.0,19164.0,"Python,Docker",17981.5
+Data Analyst,Garcia Group,Warszawa,17395.0,20038.0,"SQL,Python,Python,Python,PostgreSQL",18716.5
+Data Analyst,Carrillo and Sons,Kraków,9844.0,19922.0,"SQL,SQL,Python,docker,SQL",14883.0
+Data Engineer,Benson Ltd,Warszawa,17434.0,28731.0,"Docker,SQL,SQL",23082.5
+BI Developer,Smith-Kelley,Poznań,14133.0,20505.0,"Python,Docker,docker,SQL",17319.0
+Data Analyst,Johnston-Wood,Unknown,11714.0,15343.0,"SQL,PostgreSQL,Python,SQL",13528.5
+Backend Developer,"Grimes, Clark and Harmon",Unknown,14297.0,25484.0,"Python,SQL,Python,docker,Docker",19890.5
+Python Developer,Blevins PLC,Unknown,11202.0,14221.0,"Python,PostgreSQL",12711.5
+Python Developer,"Simmons, Castro and Hunter",Gdańsk,8726.0,15028.0,"Python,Python",11877.0
+BI Developer,"Chavez, Ward and Fisher",Poznań,9534.0,20376.0,"SQL,Python,docker,Docker",14955.0
+Python Developer,Arroyo LLC,Unknown,14759.0,21605.0,"Python,SQL",18182.0
+Python Developer,Rich and Sons,Warszawa,17700.0,22784.0,"Python,SQL,SQL",20242.0
+Backend Developer,Lee LLC,Poznań,9266.0,17112.0,"SQL,Python,PostgreSQL,docker,SQL",13189.0
+Backend Developer,"Pearson, Gilbert and White",Wrocław,17783.0,20049.0,"SQL,Python,Docker,Python,docker",18916.0
+Backend Developer,"Tran, Hensley and Coleman",Kraków,11369.0,19201.0,"Python,SQL,SQL,PostgreSQL",15285.0
+BI Developer,"Simon, Reyes and Mcdaniel",Warszawa,8389.0,15045.0,"SQL,Python,SQL",11717.0
+Backend Developer,Wang-Martinez,Gdańsk,10866.0,22640.0,"SQL,Docker",16753.0
+Backend Developer,"Martin, Acosta and Estrada",Kraków,10069.0,17688.0,"SQL,Python,PostgreSQL",13878.5
+Python Developer,Mccarthy-Foster,Gdańsk,14530.0,19505.0,"SQL,SQL,Docker,Python",17017.5
+BI Developer,Anderson Group,Warszawa,13813.0,19617.0,"Python,Python,PostgreSQL",16715.0
+Backend Developer,"Wu, Price and Cole",Gdańsk,12139.0,23112.0,"Docker,SQL",17625.5
+Data Engineer,"Rhodes, Jacobson and Ellis",Poznań,15442.0,25655.0,"Docker,SQL",20548.5
+BI Developer,Welch Group,Warszawa,8783.0,16647.0,"Python,Python",12715.0
+Backend Developer,May-Griffin,Gdańsk,10028.0,14643.0,"Python,PostgreSQL,docker,Docker",12335.5
+Python Developer,"Cox, Gamble and Long",Kraków,13528.0,16314.0,"Python,docker",14921.0
+Backend Developer,Miller Inc,Kraków,17828.0,21549.0,"Python,docker",19688.5
+Python Developer,Wright-Middleton,Poznań,16392.0,23979.0,"SQL,Docker,Python,PostgreSQL,Python",20185.5
+Python Developer,"Duncan, Brooks and Herrera",Gdańsk,12637.0,20629.0,"Python,Docker,SQL,PostgreSQL",16633.0
+Backend Developer,Miller-Jackson,Kraków,14505.0,23995.0,"Python,Docker,PostgreSQL",19250.0
+Backend Developer,Oconnor Group,Kraków,10570.0,16498.0,"Python,PostgreSQL,docker",13534.0
+Backend Developer,"Morgan, Rodriguez and Phillips",Poznań,17169.0,25368.0,"docker,SQL,SQL",21268.5
+Python Developer,Sherman-Ford,Poznań,11453.0,22542.0,"docker,SQL",16997.5
+Backend Developer,"Smith, Chambers and Jones",Unknown,16405.0,20701.0,"SQL,docker,PostgreSQL",18553.0
+Backend Developer,Love-Long,Poznań,14098.0,25529.0,"Python,SQL,docker,SQL,Python",19813.5
+Backend Developer,Ramirez-Wilson,Unknown,15080.0,21458.0,"Docker,Python,docker",18269.0
+Python Developer,Andrews-Ford,Gdańsk,9530.0,16997.0,"Python,Python,SQL",13263.5
+Data Engineer,Carlson-Cook,Unknown,10376.0,14175.0,"SQL,docker,Python,SQL",12275.5
+Data Analyst,"Lewis, Stevenson and Johnson",Warszawa,12984.0,16529.0,"PostgreSQL,docker,SQL,Python,Python",14756.5
+Data Engineer,Webb-Medina,Warszawa,10744.0,17679.0,"SQL,PostgreSQL,SQL,Python",14211.5
+Backend Developer,"Taylor, Wilson and Collier",Unknown,14608.0,18477.0,"Python,Python,SQL,SQL,SQL",16542.5
+Python Developer,Tran-Meyers,Unknown,9456.0,21278.0,"Python,SQL",15367.0
+Data Engineer,Tyler-Williams,Kraków,11549.0,20767.0,"Docker,SQL,Python,docker,PostgreSQL",16158.0
+BI Developer,Singleton-Price,Poznań,14438.0,19090.0,"Python,Docker",16764.0
+Python Developer,Webb-Flowers,Unknown,9565.0,13527.0,"Python,SQL,docker,Docker,SQL",11546.0
+Data Engineer,Rogers Group,Wrocław,11567.0,21378.0,"Python,PostgreSQL,Python,SQL,SQL",16472.5
+BI Developer,"Jordan, Erickson and Flowers",Poznań,12144.0,23323.0,"SQL,Python,SQL,Docker,docker",17733.5
+BI Developer,Vance-Young,Unknown,9358.0,15079.0,"docker,SQL,Python,SQL,SQL",12218.5
+Python Developer,Valentine-Herrera,Poznań,10025.0,15520.0,"docker,Docker,Python",12772.5
+Backend Developer,"Hodges, Gomez and Schaefer",Poznań,17006.0,27675.0,"Python,Docker,SQL,SQL",22340.5
+BI Developer,"Kelly, Hayes and Rogers",Gdańsk,17287.0,26653.0,"PostgreSQL,SQL,Python,docker",21970.0
+Data Analyst,Mason Inc,Unknown,10646.0,16830.0,"docker,SQL,Python,Python",13738.0
+Python Developer,Smith Group,Kraków,13772.0,16990.0,"Python,SQL",15381.0
+Python Developer,Reynolds Ltd,Warszawa,9130.0,17295.0,"SQL,SQL",13212.5
+Backend Developer,Thompson-Armstrong,Kraków,10125.0,16424.0,"SQL,Python,Python",13274.5
+Data Engineer,Harper Group,Warszawa,14208.0,21874.0,"SQL,PostgreSQL",18041.0
+Python Developer,Thompson Inc,Kraków,15934.0,18017.0,"SQL,SQL,Python",16975.5
+Data Engineer,Young Inc,Warszawa,16234.0,18540.0,"SQL,docker,Python,Docker,Python",17387.0
+Data Engineer,Wallace PLC,Poznań,8648.0,18888.0,"Python,docker,SQL,Python,PostgreSQL",13768.0
+Data Engineer,"Martinez, Golden and Kaufman",Gdańsk,10215.0,13126.0,"Docker,Python,SQL",11670.5
+Backend Developer,Weaver Group,Gdańsk,15407.0,24777.0,"Python,Python,PostgreSQL",20092.0
+Backend Developer,"Vance, Gibson and Mills",Poznań,14651.0,26532.0,"SQL,Python",20591.5
+Data Engineer,Boyd-Mason,Poznań,13142.0,23292.0,"Docker,Python,Python",18217.0
+BI Developer,Carson-Savage,Warszawa,12157.0,22873.0,"SQL,SQL,PostgreSQL,Python,docker",17515.0
+BI Developer,Hansen-Francis,Unknown,17478.0,26355.0,"docker,Python,Python",21916.5
+Data Analyst,Andrews-Perkins,Unknown,11028.0,16950.0,"Python,Docker,Python,docker,SQL",13989.0
+BI Developer,"Mora, Cabrera and Carter",Warszawa,10078.0,20966.0,"SQL,SQL",15522.0
+BI Developer,Mitchell Group,Poznań,15587.0,17796.0,"SQL,PostgreSQL,docker,Docker",16691.5
+Data Engineer,"Fisher, Rodriguez and Norris",Kraków,13245.0,24288.0,"SQL,Python,Python,SQL",18766.5
+Data Analyst,Wong Inc,Kraków,13898.0,25315.0,"docker,Docker,SQL",19606.5
+Data Analyst,"Diaz, White and Barajas",Wrocław,9917.0,21085.0,"Python,Python",15501.0
+Data Engineer,Jimenez-Barr,Poznań,14908.0,20287.0,"docker,Docker,Python",17597.5
+Backend Developer,"Mason, Knight and Franklin",Unknown,11929.0,17852.0,"Python,Python,PostgreSQL,Docker",14890.5
+Data Engineer,"Haley, Elliott and Hayes",Gdańsk,13619.0,25396.0,"Python,PostgreSQL,SQL",19507.5
+Data Analyst,Campbell-Murphy,Kraków,11052.0,16746.0,"Docker,Python",13899.0
+BI Developer,Rivera-Bennett,Gdańsk,11567.0,18785.0,"Python,PostgreSQL",15176.0
+Data Analyst,"Davis, Ellis and Black",Warszawa,17115.0,22219.0,"Docker,SQL,Python",19667.0
+Backend Developer,Mcconnell-James,Poznań,14777.0,22092.0,"SQL,Python,docker,Python",18434.5
+BI Developer,Lopez Ltd,Kraków,8503.0,11635.0,"Python,Python",10069.0
+Python Developer,Nelson-Johnson,Unknown,11818.0,20289.0,"Python,docker,SQL,PostgreSQL",16053.5
+Backend Developer,Lee Ltd,Warszawa,15286.0,23528.0,"PostgreSQL,SQL,docker,SQL,Python",19407.0
+Data Analyst,Smith-Lester,Gdańsk,17951.0,21342.0,"Python,SQL,docker,Python,Python",19646.5
+Data Analyst,"Jenkins, Hogan and Robinson",Kraków,13606.0,19104.0,"SQL,docker,Docker",16355.0
+Data Analyst,Erickson-Miller,Wrocław,8949.0,20594.0,"Python,docker,SQL,SQL",14771.5
+Data Engineer,Hernandez and Sons,Kraków,15679.0,19125.0,"SQL,SQL,Docker,SQL,Python",17402.0
+BI Developer,"Perez, Curtis and Cunningham",Kraków,11056.0,20685.0,"Python,Python,Docker,Python,PostgreSQL",15870.5
+BI Developer,Gonzalez Inc,Gdańsk,11180.0,20929.0,"Python,Docker,SQL",16054.5
+Backend Developer,Miller-Carrillo,Kraków,14001.0,19665.0,"SQL,docker,Python,Python",16833.0
+Data Engineer,"Roach, Vazquez and Gross",Kraków,13771.0,22984.0,"Docker,Python,Python,PostgreSQL,SQL",18377.5
+Python Developer,Long Ltd,Kraków,11017.0,17054.0,"PostgreSQL,SQL",14035.5
+BI Developer,Bailey LLC,Kraków,12985.0,23710.0,"docker,SQL,Python,Python,PostgreSQL",18347.5
+Data Engineer,"Boyle, Herman and Dominguez",Poznań,15019.0,21374.0,"Python,Docker",18196.5
+Data Analyst,Pittman Group,Unknown,10692.0,19167.0,"PostgreSQL,Docker,SQL",14929.5
+Data Analyst,Lloyd Inc,Poznań,15784.0,24475.0,"SQL,PostgreSQL,Docker,Python",20129.5
+Python Developer,Parker-Kim,Poznań,15433.0,26849.0,"SQL,Python,SQL",21141.0
+BI Developer,Russo-Navarro,Warszawa,14923.0,22925.0,"SQL,Python,SQL,SQL",18924.0
+Data Engineer,Mcclain-Hill,Gdańsk,9329.0,18215.0,"SQL,SQL,SQL,Docker",13772.0
+Backend Developer,Jordan LLC,Warszawa,14210.0,16483.0,"Python,SQL,Python",15346.5
+Data Engineer,Wilson-Edwards,Gdańsk,10147.0,21033.0,"PostgreSQL,Docker,SQL,SQL,Python",15590.0
+Backend Developer,"Holmes, Harper and Hawkins",Poznań,11577.0,14523.0,"SQL,PostgreSQL,Python,SQL",13050.0
+Python Developer,Walls Inc,Poznań,8029.0,14102.0,"Python,PostgreSQL,SQL,docker,Python",11065.5
+Data Analyst,"Lee, Johnson and Anderson",Warszawa,12073.0,15765.0,"PostgreSQL,Python,Docker",13919.0
+Backend Developer,"Zimmerman, Jimenez and Owen",Warszawa,15249.0,20192.0,"Python,Python,SQL,docker,PostgreSQL",17720.5
+Data Engineer,Gonzalez Group,Gdańsk,9125.0,19619.0,"Python,SQL",14372.0
+Backend Developer,Stewart Inc,Gdańsk,8539.0,14727.0,"Python,Python,Docker,SQL",11633.0
+Python Developer,Buchanan-Wagner,Gdańsk,11637.0,19770.0,"PostgreSQL,docker,SQL,Python,Docker",15703.5
+Python Developer,Henderson Ltd,Poznań,15509.0,26323.0,"Python,Python",20916.0
+Data Engineer,Williams Group,Warszawa,9154.0,19360.0,"docker,SQL,PostgreSQL,Docker,SQL",14257.0
+BI Developer,Massey LLC,Warszawa,8550.0,14379.0,"PostgreSQL,Docker,SQL",11464.5
+Data Analyst,"Gordon, Jones and Ray",Unknown,17104.0,19453.0,"Docker,SQL,Python",18278.5
+BI Developer,Yu LLC,Wrocław,17466.0,20432.0,"Docker,Python",18949.0
+Data Analyst,"Daugherty, Wright and Bass",Poznań,11541.0,19253.0,"Python,Docker",15397.0
+Python Developer,Griffin LLC,Wrocław,9732.0,21602.0,"PostgreSQL,Docker,Python,docker",15667.0
+Data Engineer,Abbott LLC,Wrocław,17567.0,27493.0,"PostgreSQL,Python",22530.0
+BI Developer,Mcgrath and Sons,Gdańsk,11861.0,14844.0,"Python,docker,SQL,SQL,PostgreSQL",13352.5
+Data Analyst,Norman-Mathews,Kraków,13703.0,20176.0,"Python,PostgreSQL,Python,SQL,SQL",16939.5
+Python Developer,Fleming Ltd,Kraków,11719.0,14133.0,"Docker,docker",12926.0
+Data Analyst,Bowman-Watson,Kraków,15102.0,18353.0,"PostgreSQL,SQL,docker,Python,Docker",16727.5
+Data Engineer,White-Rodriguez,Poznań,12054.0,18802.0,"Docker,docker,Python,SQL,SQL",15428.0
+Data Analyst,Brown-Hodges,Unknown,14905.0,19360.0,"Docker,SQL",17132.5
+Python Developer,"Smith, Rice and Taylor",Unknown,15222.0,23193.0,"PostgreSQL,SQL,docker,Python,SQL",19207.5
+BI Developer,Carroll-Wilkerson,Unknown,11808.0,19406.0,"Docker,Python",15607.0
+Data Analyst,Hodge Group,Poznań,14359.0,24051.0,"docker,Python,SQL,PostgreSQL",19205.0
+Data Engineer,"Holmes, Allen and Hudson",Warszawa,13436.0,20373.0,"SQL,SQL",16904.5
+Data Engineer,Bridges-Brown,Wrocław,9676.0,19612.0,"Docker,PostgreSQL,SQL,Python,SQL",14644.0
+Data Engineer,Byrd-Martinez,Gdańsk,15357.0,17459.0,"Python,Docker,Python",16408.0
+Data Engineer,"Smith, Mccarthy and Lopez",Warszawa,16028.0,27067.0,"SQL,Python,PostgreSQL",21547.5
+Python Developer,"Moran, Harris and Hartman",Unknown,14468.0,17619.0,"Python,SQL,PostgreSQL,SQL",16043.5
+BI Developer,"Bishop, Baldwin and Herrera",Unknown,15694.0,19414.0,"Python,PostgreSQL,Docker",17554.0
+Backend Developer,Haynes Group,Kraków,15870.0,18521.0,"SQL,docker,Docker",17195.5
+BI Developer,King-Brooks,Wrocław,13832.0,20108.0,"PostgreSQL,Python",16970.0
+Data Analyst,"Martin, Fox and Simmons",Kraków,9722.0,15518.0,"PostgreSQL,Python,SQL,SQL,Docker",12620.0
+Data Engineer,"Leon, Phillips and Ferguson",Gdańsk,16233.0,21492.0,"Docker,Python",18862.5
+Python Developer,Lewis-Johnson,Gdańsk,10624.0,16101.0,"SQL,Docker,SQL,Python",13362.5
+BI Developer,Gonzalez Ltd,Poznań,13052.0,17810.0,"SQL,Docker,Python",15431.0
+BI Developer,Fitzgerald PLC,Kraków,17204.0,23858.0,"SQL,Python",20531.0
+Python Developer,Frazier Inc,Unknown,15736.0,23772.0,"PostgreSQL,SQL,Python,docker",19754.0
+Data Engineer,Williams-Flores,Kraków,11062.0,15094.0,"SQL,PostgreSQL,SQL",13078.0
+Python Developer,"Hill, Suarez and Rivera",Kraków,10964.0,17274.0,"Python,Docker,PostgreSQL,Python",14119.0
+Data Analyst,Morales Group,Wrocław,8344.0,13051.0,"PostgreSQL,docker,Python",10697.5
+BI Developer,"Howard, Richardson and Lucas",Warszawa,14929.0,18080.0,"PostgreSQL,SQL,Python",16504.5
+Data Engineer,Pitts Inc,Unknown,17484.0,24496.0,"Python,Docker",20990.0
+BI Developer,Brown-Rodriguez,Kraków,9641.0,16213.0,"PostgreSQL,SQL",12927.0
+BI Developer,Cervantes-Wells,Kraków,12138.0,22003.0,"SQL,Python,SQL",17070.5
+Backend Developer,"Clark, Edwards and Elliott",Warszawa,11395.0,20247.0,"Python,Python,SQL",15821.0
+Data Engineer,"Williams, Hodges and Rogers",Warszawa,8583.0,19174.0,"Python,SQL,SQL",13878.5
+BI Developer,Jones Group,Poznań,15365.0,17942.0,"Docker,SQL,Python,docker",16653.5
+Backend Developer,Sullivan-Powell,Kraków,13634.0,20965.0,"SQL,PostgreSQL,Python",17299.5
+BI Developer,Chavez and Sons,Gdańsk,9326.0,15074.0,"SQL,SQL",12200.0
+Backend Developer,Flores PLC,Gdańsk,9285.0,16492.0,"Python,Python",12888.5
